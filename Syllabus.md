@@ -35,8 +35,7 @@ Exact topics, exercises, dates and times TBD.
 1. Types of data systems: plusses and minuses
 2. Databases (manageable, scalable) versus spreadsheets (convenient)
 3. Requirements: Capacity Planning, Modes of Access, Security
-4. HoE: Cloud DBs: [eScience](https://escience.washington.edu/), 
-[SQLShare](http://escience.washington.edu/sqlshare), 
+4. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare), 
 [Google Fusion Tables](https://www.google.com/fusiontables), 
 [YQL Data Tables](http://www.datatables.org/)
 5. Discussion
