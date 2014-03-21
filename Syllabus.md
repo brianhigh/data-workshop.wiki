@@ -19,8 +19,18 @@ items (i.e., "homework") to prepare for the next meeting.
 50 min.
 ```
 
-Most course materials will be available freely over the Internet. Some
-resources, however, will be accessed as eBooks* through the Seattle
+We will be using the following as a textbook for our workshops:
+
+   Practical Computing for Biologists
+
+http://www.sinauer.com/catalog/biology/practical-computing-for-biologists.html
+http://www.amazon.com/dp/0878933913
+
+The handy references tables from appendices can be downloaded freely here:
+http://practicalcomputing.org/files/PCfB_Appendices.pdf
+   
+Most other course materials will be available freely over the Internet. 
+Some resources, however, will be accessed as eBooks* through the Seattle
 Public Library. If you do not already have a SPL card, you can register
 to get one here:
 
@@ -35,7 +45,8 @@ Exact topics, exercises, dates and times TBD.
 1. Types of data systems: plusses and minuses
 2. Databases (manageable, scalable) versus spreadsheets (convenient)
 3. Requirements: Capacity Planning, Modes of Access, Security
-4. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare), 
+4. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) 
+[SQLShare](http://escience.washington.edu/sqlshare), 
 [Google Fusion Tables](https://www.google.com/fusiontables), 
 [YQL Data Tables](http://www.datatables.org/)
 5. Discussion
@@ -73,7 +84,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 2. Entity-Relationship Diagrams (ERDs), Schemas, and Data Dictionaries (DDs)
 3. Normalization (for ease of maintenance and performance)
 4. Example: Given a DFD, now create an ERD
-5. HoE: Design a relational database (ERD) (Creately, Gliffy, MyWb)
+5. HoE: Design a relational database (ERD) (Creately, Gliffy, MySQL Workbench)
 6. Discussion
 7. Action Items (readings, videos and tasks)
 8. See also: 
@@ -85,3 +96,172 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
 * [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
+
+### Building Database Tables
+1. Defining data types and contraints
+2. Creating a Schema given an ERD
+3. Database design tools (Examples: MySQL Workbench, pgAdmin)
+4. Example: Create some tables (and relations) from ERD
+5. HoE: Creating more tables from ERD
+6. Discussion
+7. Action Items (readings, videos and tasks)
+8. See also:
+
+* [Create New Table (in MyWb)](https://dev.mysql.com/doc/workbench/en/wb-create-new-table.html)
+* [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
+* [MySQL WB Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
+* [Install PgSQL Video](https://www.youtube.com/watch?v=-f9lke78g2U)
+* [pgAdmin Video](https://www.youtube.com/watch?v=1wvDVBjNDys
+* [SQL Integrity Constraints](http://beginner-sql-tutorial.com/sql-integrity-constraints.htm)
+* [Database Schema](https://en.wikipedia.org/wiki/Database_schema)
+* [Schema](http://www.webopedia.com/TERM/S/schema.html)
+
+### Database Applications
+1. Data entry forms, "business logic", and reports
+2. Connecting to databases with ODBC
+3. Database queries with Structured Query Language (SQL)
+4. Example: Entering/importing data and running queries
+5. HoE: Connect to a database, enter data, and run queries
+6. Discussion
+7. Action Items (readings, videos and tasks)
+8. References:
+
+* [MySQL WB Imports Video](http://www.youtube.com/watch?v=tnhJa_zYNVY)
+* [Stata ODBC](http://www.stata.com/help.cgi?odbc)
+
+### Structured Query Language (SQL)
+1. CRUD: Create, Read, Update and Delete
+2. Creating tables with SQL (CREATE TABLE)
+3. SELECT, WHERE, and GROUP BY
+4. Various kinds of JOINs
+5. HoE: Try some SQL on your tables
+6. Discussion
+7. Action Items (readings, videos and tasks)
+8. References:
+
+* [SQL Tutorial and online practice tool](http://www.w3schools.com/sql/)
+* [SQL Joins](https://www.youtube.com/watch?v=SmDZaH855qE)
+* [SQL for Dummies Cheat Sheet](http://goo.gl/vjU9lf)
+
+### Embedded SQL
+1. Embedding SQL in other environments (Stata, R, etc.)
+2. Using a SQL query to populate a data structure
+3. Examples with RStudio and Stata
+4. HoE: Try embedded SQL with R, Stata, SAS, SPSS, Python, etc.
+5. Discussion
+6. Action Items (readings, videos and tasks)
+7. References:
+
+* [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
+
+### Mobile Data Collection
+1. ODK Collect (Android App) and Aggregate (Server)
+2. How to connect to ODK and create forms
+3. Examples using DEOHS ODK Server
+4. HoE: Create some ODK forms
+5. Discussion
+6. Action Items (readings, videos and tasks)
+7. References:
+
+* [ODK](http://opendatakit.org/)
+    
+### Server Administration
+1. Different ways to run ODK Aggregate
+2. Example: Creating a ODK virtual machine (VM)
+3. Security: accounts, passwords, services, firewalls, updates
+4. HoE: Create an ODK (on Linux) VM with a VirtualBox "appliance"
+5. Discussion
+6. Action Items (readings, videos and tasks)
+7. References:
+
+* [ODK Aggregate VM](http://opendatakit.org/2013/02/announcing-the-odk-aggregate-vm/)
+
+### Web-enabled Data: Applications and Frameworks
+1. From CGI to Frameworks: A brief history of web apps
+2. Web languages and their associated frameworks (RoR, Cake, Django)
+3. Content Management Systems (CMS): Drupal, Joomla, WordPress
+4. Example: R and Shiny web app, "showcase", demo
+5. HoE: Build a simple Shiny web site
+6. Discussion
+7. Action Items (readings, videos and tasks)
+8. References:
+
+* [Shiny](http://www.rstudio.com/shiny/)
+    
+### Project Management (PM) and Version Control Systems (VCS)
+1. Project Management and Collaboration Tools
+2. Version Control Systems (Git, Subversion, Mercurial)
+3. Cloud-based PM and VCS: Redmine, GitHub, GoogleCode
+4. Example: Exploring Redmine and Git
+5. HoE: Using Redmine and Git to manage your code, docs, and project
+6. References:
+
+* [GitHub](https://github.com/)
+* [DEOHS Redmine](https://redmine.deohs.washington.edu/)
+
+
+## Additional Materials: eBooks
+
+Some of the eBooks we will be using (a page here, a section there) are:
+
+* [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
+* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
+* [Practical Data Analysis](http://seattle.bibliocommons.com/item/show/2977399030_practical_data_analysis)
+* [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
+* [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
+* [Sams Teach Yourself SQL In 10 Minutes, Fourth Edition](http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition)
+* [Downloads for SAMS SQL book](http://forta.com/books/0672336073/)
+* [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
+* [Python For Data Analysis](http://seattle.bibliocommons.com/item/show/2897854030_python_for_data_analysis)
+* [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
+* [Learning R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781449357160)
+* [Bad Data Handbook](http://seattle.bibliocommons.com/item/show/2896620030_bad_data_handbook)
+* [SQL For Dummies, 8th Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/sql/9781118657119)
+* [Mastering Redmine](http://seattle.bibliocommons.com/item/show/2920711030_mastering_redmine)
+* [Version Control With Git, 2nd Edition](http://seattle.bibliocommons.com/item/show/2847665030_version_control_with_git,_2nd_edition)
+* [Git - Version Control for Everyone](http://seattle.bibliocommons.com/item/show/2937299030_git_-_version_control_for_everyone)
+
+
+If you prefer paper books, purchase any of the above, or consider:
+
+* [Relational DB Design ..., 3rd ed.](http://www.amazon.com/dp/0123747309)
+* [SQL Clearly Explained, 3rd ed.](http://www.amazon.com/dp/0123756979)
+
+... both by Jan L. Harrington, who really does "clearly explain" things.
+The used prices for these are very affordable - $8 to $12 each.
+
+
+## Participant Profiles:
+
+```
+1.) Primarily a windows user
+2.) I have some experience with STATA, very little with R (not super
+comfortable w/o being able to search google and have my past do files)
+3.) I have my data in STATA and excel
+4.) I would like to learn more about what I am doing while managing data
+(not just how to do it)
+5.) I have to do 5 more sampling "runs" by June 22nd, 2014, and I have to
+defend my proposal by December 12th,
+2014.  Otherwise I do not have any long term goals.
+```
+
+```
+1. Primarily a mac user. However, I use windows on a daily basis and for
+all programming tasks (although curious about Apple scripts and linux).
+2. Most experience with SAS and Stata programming. Very little R
+experience. I also use ArcGIS, but only via menuing/gui. I'd really like to
+learn Python for scriping in ArcGIS (and everywhere is, it seems).
+3. My data are in .xls, .xlsx, .csv, .mdb, .dta, and .sas7bdat. Both
+character and numeric data. These data originated from previous projects
+that I was not involved with. Content and structure varies. I currently am
+in the process of creating data dictionaries in an effort to keep myself
+organized.
+4. While I am in survival mode for some tasks (and thus need to know just
+enough to finish them on time), I prefer to have a more complete
+understanding because that is (usually) more edifying. I suppose this is on
+a case-by-case basis for me.
+5. For one project, I already have data described in #3 that I'd like to
+have at least partially analyzed by the end of spring quarter. For another
+project, I will be collecting interview data in May and June. I would like
+to have those data analyzed by August 30 if at all possible.
+```
