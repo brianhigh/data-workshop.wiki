@@ -1,4 +1,4 @@
-## Data Management Workshop for Public Health Researchers
+## Data Management for Researchers
 
 This is a tentative schedule for a collaborative, hands-on course
 in data management for academic scientific research projects.
