@@ -111,7 +111,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 * [MySQL WB Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
 * [Install PgSQL Video](https://www.youtube.com/watch?v=-f9lke78g2U)
-* [pgAdmin Video](https://www.youtube.com/watch?v=1wvDVBjNDys
+* [pgAdmin Video](https://www.youtube.com/watch?v=1wvDVBjNDys)
 * [SQL Integrity Constraints](http://beginner-sql-tutorial.com/sql-integrity-constraints.htm)
 * [Database Schema](https://en.wikipedia.org/wiki/Database_schema)
 * [Schema](http://www.webopedia.com/TERM/S/schema.html)
