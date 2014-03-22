@@ -223,6 +223,8 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Mastering Redmine](http://seattle.bibliocommons.com/item/show/2920711030_mastering_redmine)
 * [Version Control With Git, 2nd Edition](http://seattle.bibliocommons.com/item/show/2847665030_version_control_with_git,_2nd_edition)
 * [Git - Version Control for Everyone](http://seattle.bibliocommons.com/item/show/2937299030_git_-_version_control_for_everyone)
+* [LabVIEW Graphical Programming Cookbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/ide/9781782171409?bookview=overview)
+* [MATLAB for Neuroscientists, 2nd Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/computer-aided-engineering/9780123838360)
 
 
 If you prefer paper books, purchase any of the above, or consider:
