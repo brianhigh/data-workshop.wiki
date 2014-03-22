@@ -41,7 +41,7 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 Exact topics, exercises, dates and times TBD.
 
-### Data System Essentials
+### Session 1: Data System Essentials
 1. Types of data systems: what they are, different types, plusses and minuses
 2. Sidebar: Most interactive websites are "database-driven" (Google, Facebook, Twitter, etc.)
 3. Databases (manageable, scalable) versus spreadsheets (convenient)
@@ -59,7 +59,7 @@ Exact topics, exercises, dates and times TBD.
 * [Topics in Data Management](http://en.wikipedia.org/wiki/Data_management#Topics_in_Data_Management)
 * [*These* data?](http://en.wikipedia.org/wiki/Data#Usage_in_English)
     
-### Database Analysis and Design
+### Session 2: Database Analysis and Design
 1. Database Analysis: Investigating what you have
 2. Database Design: Inventing what you need
 3. Case Study: A real example from a research project
@@ -82,7 +82,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [10 Steps to SQL Success](http://www.dummies.com/how-to/content/10-steps-to-sql-success.html)
 * [Graphical Data Flow Programming in LabVIEW Video](https://www.youtube.com/watch?v=PqxStfwjQoQ&list=PLB968815D7BB78F9C)
 
-### Introduction to Relational Databases
+### Session 3: Introduction to Relational Databases
 1. Identifying entities, relationships, and keys
 2. Entity-Relationship Diagrams (ERDs), Schemas, and Data Dictionaries (DDs)
 3. Sidebar: Firefox history is a relational database
@@ -101,7 +101,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
 
-### Building Database Tables
+### Session 4: Building Database Tables
 1. Defining data types and constraints
 2. Creating a Schema given an ERD
 3. Database design tools (Examples: MySQL Workbench, pgAdmin)
@@ -120,7 +120,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [Database Schema](https://en.wikipedia.org/wiki/Database_schema)
 * [Schema](http://www.webopedia.com/TERM/S/schema.html)
 
-### Database Applications
+### Session 5: Database Applications
 1. Data entry forms, "business logic", and reports
 2. Connecting to databases with ODBC
 3. Database queries with Structured Query Language (SQL)
@@ -133,7 +133,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [MySQL WB Imports Video](http://www.youtube.com/watch?v=tnhJa_zYNVY)
 * [Stata ODBC](http://www.stata.com/help.cgi?odbc)
 
-### Structured Query Language (SQL)
+### Session 6: Structured Query Language (SQL)
 1. CRUD: Create, Read, Update and Delete
 2. Creating tables with SQL (CREATE TABLE)
 3. SELECT, WHERE, and GROUP BY
@@ -147,7 +147,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [SQL Joins](https://www.youtube.com/watch?v=SmDZaH855qE)
 * [SQL for Dummies Cheat Sheet](http://goo.gl/vjU9lf)
 
-### Embedded SQL
+### Session 7: Embedded SQL
 1. Embedding SQL in other environments (Stata, R, etc.)
 2. Using a SQL query to populate a data structure
 3. Examples with RStudio and Stata
@@ -158,7 +158,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 
 * [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
 
-### Mobile Data Collection
+### Session 8: Mobile Data Collection
 1. ODK Collect (Android App) and Aggregate (Server)
 2. How to connect to ODK and create forms
 3. Examples using DEOHS ODK Server
@@ -169,7 +169,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 
 * [ODK](http://opendatakit.org/)
     
-### Server Administration
+### Session 9: Server Administration
 1. Different ways to run ODK Aggregate
 2. Example: Creating a ODK virtual machine (VM)
 3. Security: accounts, passwords, services, firewalls, updates
@@ -180,7 +180,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 
 * [ODK Aggregate VM](http://opendatakit.org/2013/02/announcing-the-odk-aggregate-vm/)
 
-### Project Management (PM) and Version Control Systems (VCS)
+### Session 10: Project Management (PM) and Version Control Systems (VCS)
 1. Project Management and Collaboration Tools
 2. Version Control Systems (Git, Subversion, Mercurial)
 3. Cloud-based PM and VCS: Redmine, GitHub, GoogleCode
@@ -191,7 +191,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [GitHub](https://github.com/)
 * [DEOHS Redmine](https://redmine.deohs.washington.edu/)
 
-### Web-enabled Data: Applications and Frameworks
+### Session 11: Web-enabled Data: Applications and Frameworks
 1. From CGI to Frameworks: A brief history of web apps
 2. Web languages and their associated frameworks (RoR, Cake, Django)
 3. Content Management Systems (CMS): Drupal, Joomla, WordPress
