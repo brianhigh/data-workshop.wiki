@@ -36,6 +36,21 @@ to get one here:
 
 http://www.spl.org/using-the-library/get-started/get-a-library-card
 
+## Learning Objectives
+
+Participants in this course should expect to learn:
+
+* When to consider the use of a database system for scientific research projects
+* How to determine project requirements and anticipate disk, memory and processing needs
+* The basics of data security in networked environments
+* Practical skills in managing, converting, and processing data files
+* Familiarity with and working knowledge of command-line-interface (CLI) skills
+* Basic database programming skills using the SQL language
+* How to design and implement a relational database
+* How to connect to and use a database from various statistical applications
+* How websites are built on (and from) database systems (and other web technologies)
+* Basic systems administration skills such as installing software and configuring services
+* Familiarity with virtual machine (VM) technology and how to use it for data system development
 
 ## Course Outline
 
