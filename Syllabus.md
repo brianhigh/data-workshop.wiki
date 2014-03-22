@@ -112,7 +112,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 7. Action Items (readings, videos and tasks)
 8. See also:
 
-* [Create New Table (in MyWb)](https://dev.mysql.com/doc/workbench/en/wb-create-new-table.html)
+* [Create New Table (in MySQL Workbench)](https://dev.mysql.com/doc/workbench/en/wb-create-new-table.html)
 * [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 * [MySQL WB Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
 * [Install PgSQL Video](https://www.youtube.com/watch?v=-f9lke78g2U)
