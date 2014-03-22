@@ -80,7 +80,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [How to Draw a DFD](https://www.youtube.com/watch?v=KA4rRnihLII)
 * [Creating Sturdy Databases in SQL](http://www.dummies.com/how-to/content/creating-sturdy-databases-in-sql.html)
 * [10 Steps to SQL Success](http://www.dummies.com/how-to/content/10-steps-to-sql-success.html)
-* [Graphical Data Flow Programming in LabVIEW](https://www.youtube.com/watch?v=PqxStfwjQoQ&list=PLB968815D7BB78F9C)
+* [Graphical Data Flow Programming in LabVIEW Video](https://www.youtube.com/watch?v=PqxStfwjQoQ&list=PLB968815D7BB78F9C)
 
 ### Introduction to Relational Databases
 1. Identifying entities, relationships, and keys
