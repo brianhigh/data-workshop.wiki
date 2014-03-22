@@ -42,16 +42,18 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 Exact topics, exercises, dates and times TBD.
 
 ### Data System Essentials
-1. Types of data systems: plusses and minuses
-2. Databases (manageable, scalable) versus spreadsheets (convenient)
-3. Requirements: Capacity Planning, Modes of Access, Security
-4. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) 
+1. Types of data systems: what they are, different types, plusses and minuses
+2. Sidebar: Most interactive websites are "database-driven" (Google, Facebook, Twitter, etc.)
+3. Databases (manageable, scalable) versus spreadsheets (convenient)
+4. Sidebar: File types, line-endings, human/computer readable formats, and text editors
+5. Data System Requirements: Capacity Planning, Modes of Access, Security
+6. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) 
 [SQLShare](http://escience.washington.edu/sqlshare), 
 [Google Fusion Tables](https://www.google.com/fusiontables), 
 [YQL Data Tables](http://www.datatables.org/)
-5. Discussion
-6. Action Items (readings, videos and tasks)
-7. See also: 
+7. Discussion
+8. Action Items (readings, videos and tasks)
+9. See also: 
 
 * [DailyViz Fusion Tables Examples](http://thedailyviz.com/tag/google-fusion-tables/)
 * [Topics in Data Management](http://en.wikipedia.org/wiki/Data_management#Topics_in_Data_Management)
@@ -82,12 +84,13 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 ### Introduction to Relational Databases
 1. Identifying entities, relationships, and keys
 2. Entity-Relationship Diagrams (ERDs), Schemas, and Data Dictionaries (DDs)
-3. Normalization (for ease of maintenance and performance)
-4. Example: Given a DFD, now create an ERD
-5. HoE: Design a relational database (ERD) (Creately, Gliffy, MySQL Workbench)
-6. Discussion
-7. Action Items (readings, videos and tasks)
-8. See also: 
+3. Sidebar: Firefox history is a relational database
+4. Normalization (for ease of maintenance and performance)
+5. Example: Given a DFD, now create an ERD
+6. HoE: Design a relational database (ERD) (Creately, Gliffy, MySQL Workbench)
+7. Discussion
+8. Action Items (readings, videos and tasks)
+9. See also: 
 
 * [Gliffy](http://www.gliffy.com/)
 * [ERD Tutorial](https://creately.com/blog/diagrams/er-diagrams-tutorial/)
@@ -98,7 +101,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
 
 ### Building Database Tables
-1. Defining data types and contraints
+1. Defining data types and constraints
 2. Creating a Schema given an ERD
 3. Database design tools (Examples: MySQL Workbench, pgAdmin)
 4. Example: Create some tables (and relations) from ERD
