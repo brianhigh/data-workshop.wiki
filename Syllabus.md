@@ -57,7 +57,8 @@ Exact topics, exercises, dates and times TBD.
 
 * [DailyViz Fusion Tables Examples](http://thedailyviz.com/tag/google-fusion-tables/)
 * [Topics in Data Management](http://en.wikipedia.org/wiki/Data_management#Topics_in_Data_Management)
-* [*These* data?](http://en.wikipedia.org/wiki/Data#Usage_in_English)
+* [*That* information, *These* data?](http://en.wikipedia.org/wiki/Data#Usage_in_English)
+* [Is "Data" Singular or Plural?](http://www.quickanddirtytips.com/education/grammar/is-data-singular-or-plural?page=all)
     
 ### Session 2: Database Analysis and Design
 1. Database Analysis: Investigating what you have
