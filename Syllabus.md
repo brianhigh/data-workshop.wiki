@@ -179,6 +179,17 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 
 * [ODK Aggregate VM](http://opendatakit.org/2013/02/announcing-the-odk-aggregate-vm/)
 
+### Project Management (PM) and Version Control Systems (VCS)
+1. Project Management and Collaboration Tools
+2. Version Control Systems (Git, Subversion, Mercurial)
+3. Cloud-based PM and VCS: Redmine, GitHub, GoogleCode
+4. Example: Exploring Redmine and Git
+5. HoE: Using Redmine and Git to manage your code, docs, and project
+6. References:
+
+* [GitHub](https://github.com/)
+* [DEOHS Redmine](https://redmine.deohs.washington.edu/)
+
 ### Web-enabled Data: Applications and Frameworks
 1. From CGI to Frameworks: A brief history of web apps
 2. Web languages and their associated frameworks (RoR, Cake, Django)
@@ -190,17 +201,6 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 8. References:
 
 * [Shiny](http://www.rstudio.com/shiny/)
-    
-### Project Management (PM) and Version Control Systems (VCS)
-1. Project Management and Collaboration Tools
-2. Version Control Systems (Git, Subversion, Mercurial)
-3. Cloud-based PM and VCS: Redmine, GitHub, GoogleCode
-4. Example: Exploring Redmine and Git
-5. HoE: Using Redmine and Git to manage your code, docs, and project
-6. References:
-
-* [GitHub](https://github.com/)
-* [DEOHS Redmine](https://redmine.deohs.washington.edu/)
 
 
 ## Additional Materials: eBooks
