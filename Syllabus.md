@@ -146,7 +146,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 5. HoE: Connect to a database, enter data, and run queries
 6. Discussion
 7. Action Items (readings, videos and tasks)
-8. References:
+8. See also:
 
 * [MySQL WB Imports Video](http://www.youtube.com/watch?v=tnhJa_zYNVY)
 * [Stata ODBC](http://www.stata.com/help.cgi?odbc)
@@ -159,7 +159,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 5. HoE: Try some SQL on your tables
 6. Discussion
 7. Action Items (readings, videos and tasks)
-8. References:
+8. See also:
 
 * [SQL Tutorial and online practice tool](http://www.w3schools.com/sql/)
 * [SQL Joins](https://www.youtube.com/watch?v=SmDZaH855qE)
@@ -172,7 +172,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 4. HoE: Try embedded SQL with R, Stata, SAS, SPSS, Python, etc.
 5. Discussion
 6. Action Items (readings, videos and tasks)
-7. References:
+7. See also:
 
 * [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
 
@@ -183,7 +183,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 4. HoE: Create some ODK forms
 5. Discussion
 6. Action Items (readings, videos and tasks)
-7. References:
+7. See also:
 
 * [ODK](http://opendatakit.org/)
     
@@ -194,7 +194,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 4. HoE: Create an ODK (on Linux) VM with a VirtualBox "appliance"
 5. Discussion
 6. Action Items (readings, videos and tasks)
-7. References:
+7. See also:
 
 * [ODK Aggregate VM](http://opendatakit.org/2013/02/announcing-the-odk-aggregate-vm/)
 
@@ -204,7 +204,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 3. Cloud-based PM and VCS: Redmine, GitHub, GoogleCode
 4. Example: Exploring Redmine and Git
 5. HoE: Using Redmine and Git to manage your code, docs, and project
-6. References:
+6. See also:
 
 * [GitHub](https://github.com/)
 * [DEOHS Redmine](https://redmine.deohs.washington.edu/)
@@ -217,7 +217,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 5. HoE: Build a simple Shiny web site
 6. Discussion
 7. Action Items (readings, videos and tasks)
-8. References:
+8. See also:
 
 * [Shiny](http://www.rstudio.com/shiny/)
 
