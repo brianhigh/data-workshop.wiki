@@ -21,13 +21,14 @@ items (i.e., "homework") to prepare for the next meeting.
 
 We will be using the following as a textbook for our workshops:
 
-   Practical Computing for Biologists
+Practical Computing for Biologists
 
-http://www.sinauer.com/catalog/biology/practical-computing-for-biologists.html
-http://www.amazon.com/dp/0878933913
+* http://www.sinauer.com/catalog/biology/practical-computing-for-biologists.html
+* http://www.amazon.com/dp/0878933913
 
-The handy references tables from appendices can be downloaded freely here:
-http://practicalcomputing.org/files/PCfB_Appendices.pdf
+The handy reference tables from appendices can be downloaded freely here:
+
+* http://practicalcomputing.org/files/PCfB_Appendices.pdf
    
 Most other course materials will be available freely over the Internet. 
 Some resources, however, will be accessed as eBooks* through the Seattle
