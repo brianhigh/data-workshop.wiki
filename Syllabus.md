@@ -51,6 +51,7 @@ Participants in this course should expect to learn:
 * How websites are built on (and from) database systems (and other web technologies)
 * Basic systems administration skills such as installing software and configuring services
 * Familiarity with virtual machine (VM) technology and how to use it for data system development
+* How to use collaborative project management applications and revision control systems
 
 ## Course Outline
 
