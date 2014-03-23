@@ -1,0 +1,21 @@
+1. Database Analysis: Investigating what you have
+2. Database Design: Inventing what you need
+3. Case Study: A real example from a research project
+4. Data Flow Diagrams (DFDs)
+5. HoE: Create a DFD: using [Creately](https://creately.com/), 
+[Gliffy](http://www.gliffy.com/), 
+[Visio](http://office.microsoft.com/en-us/visio-help/create-a-data-flow-diagram-HP001208338.aspx), 
+or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
+6. Discussion
+7. Action Items (readings, videos and tasks)
+8. See also: 
+
+* [The Basics of Good Database Design](http://goo.gl/w2e9D)
+* [DFD over Flowcharts PDF](http://ratandon.mysite.syr.edu/cis453/notes/DFD_over_Flowcharts.pdf)
+* [DFD Slideshow](http://www.slideshare.net/NidhiSharma78/data-flow-diagram-17909732)
+* [Creately DFD](http://creately.com/diagram-community/popular/t/data-flow)
+* [DFDs - and follow link to "Article"](http://indianatech2.net/dfd.html)
+* [How to Draw a DFD](https://www.youtube.com/watch?v=KA4rRnihLII)
+* [Creating Sturdy Databases in SQL](http://www.dummies.com/how-to/content/creating-sturdy-databases-in-sql.html)
+* [10 Steps to SQL Success](http://www.dummies.com/how-to/content/10-steps-to-sql-success.html)
+* [Graphical Data Flow Programming in LabVIEW Video](https://www.youtube.com/watch?v=PqxStfwjQoQ&list=PLB968815D7BB78F9C)
