@@ -209,6 +209,18 @@ See also:
 
 #### Example 2: Using R to create a database from a "data.frame"
 
+We will be running this SQL command:
+
+```sql
+SELECT row_names AS State, Murder, Assault, 
+   ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio 
+FROM arrests 
+ORDER BY MurderAssaultRatio DESC 
+LIMIT 10
+```
+
+Here is how we will create the database and run the query in R.
+
 ```
 > str(USArrests)
 'data.frame':	50 obs. of  4 variables:
@@ -255,47 +267,24 @@ CREATE TABLE arrests
 10          Ohio    7.3     120                6.1
 ```
 
-And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement:
+And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement. First we will set `.header on`, `.mode column`, and `.width 15` so that the formatting of the output will be similar. We do this with an "init file" which we will create with `echo`, which is a shell command that sends a text string to a file. The commands look like this:
 
 ```
-brianhigh@twisty:~$ echo -e ".header on\n.mode column" > sqlite.init
+brianhigh@twisty:~$ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
 brianhigh@twisty:~$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
 -- Loading resources from sqlite.init
-State       Murder      Assault     MurderAssaultRatio
-----------  ----------  ----------  ------------------
-Hawaii      5.3         46          11.5              
-Kentucky    9.7         109         8.9               
-Georgia     17.4        211         8.2               
-Tennessee   13.2        188         7.0               
-West Virgi  5.7         81          7.0               
-Indiana     7.2         113         6.4               
-Texas       12.7        201         6.3               
-Louisiana   15.4        249         6.2               
-Mississipp  16.1        259         6.2               
-Ohio        7.3         120         6.1    
-```
-You will notice that the longer state names are truncated. A simple way to fix this is to use a longer column name. Here we will try this variation from within the SQLite command shell.
-
-```
-brianhigh@twisty:~$ sqlite3 ~/file1ea87682fba.sqlite
-SQLite version 3.7.9 2011-11-01 00:52:41
-Enter ".help" for instructions
-Enter SQL statements terminated with a ";"
-sqlite> .head on
-sqlite> .mode column
-sqlite> SELECT row_names AS StateFullName, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10;
-StateFullName  Murder      Assault     MurderAssaultRatio
--------------  ----------  ----------  ------------------
-Hawaii         5.3         46          11.5              
-Kentucky       9.7         109         8.9               
-Georgia        17.4        211         8.2               
-Tennessee      13.2        188         7.0               
-West Virginia  5.7         81          7.0               
-Indiana        7.2         113         6.4               
-Texas          12.7        201         6.3               
-Louisiana      15.4        249         6.2               
-Mississippi    16.1        259         6.2               
-Ohio           7.3         120         6.1
+State            Murder      Assault     MurderAssaultRatio
+---------------  ----------  ----------  ------------------
+Hawaii           5.3         46          11.5              
+Kentucky         9.7         109         8.9               
+Georgia          17.4        211         8.2               
+Tennessee        13.2        188         7.0               
+West Virginia    5.7         81          7.0               
+Indiana          7.2         113         6.4               
+Texas            12.7        201         6.3               
+Louisiana        15.4        249         6.2               
+Mississippi      16.1        259         6.2               
+Ohio             7.3         120         6.1
 ```
 
 See also:
