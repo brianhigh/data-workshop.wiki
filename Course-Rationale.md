@@ -1,10 +1,12 @@
+## Experiences from a University Department (UW DEOHS)
+
 Researchers in our department may discover they have difficulty managing data for three reasons:
 
 * Popular tools such as Excel spreadsheets can become overburdened with large amounts of data.
 * Collaboration can be difficult when you need to share, import, and export data of different formats.
 * Without automating common tasks, work can become tedious, laborious, and inefficient.
 
-These problems can be addressed successfully through the use of appropriate tools and sufficient training in the use of those tools. We will illustrate this with a case study.
+These problems can be addressed successfully through the use of appropriate tools and sufficient training in the use of those tools. We will illustrate this with a case study (based on a true story).
 
 ## A. Case Study: Needing Help
 
