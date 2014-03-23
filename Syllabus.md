@@ -80,4 +80,5 @@ Exact topics, exercises, dates and times TBD.
 * Session 8: [Mobile Data Collection](Mobile-Data-Collection)
 * Session 9: [Server Administration](Server-Administration)
 * Session 10: [Project Management (PM) and Version Control Systems (VCS)](Project-Management-(PM)-and-Version-Control-Systems-(VCS))
-* Session 11: [Web-enabled Data: Applications and Frameworks](Web-enabled-Data:-Applications-and-Frameworks)
+* Session 11: [Web-enabled Data: Applications and Frameworks](https://github.com/brianhigh/data-workshop/wiki/Web-enabled-Data:-Applications-and-Frameworks)
+
