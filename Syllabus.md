@@ -45,7 +45,7 @@ The used prices for these are very affordable - $8 to $12 each.
 Most other course materials will be available freely over the Internet. 
 Some resources, however, will be accessed as [eBooks](Additional-Materials:-eBooks) 
 through the Seattle Public Library. If you do not already have a SPL card, you can register
-to get one here:
+to get one here (restrictions apply):
 
 http://www.spl.org/using-the-library/get-started/get-a-library-card
 
