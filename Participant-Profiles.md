@@ -2,8 +2,6 @@
 
 #### Brian High
 
-Here are my responses:
-
 Are you primarily a windows, mac, or linux/other user?
 
 > I primarily use Linux (since the late 90s), but use Mac OSX and Windows enough to stay "current". I used a Mac primarily for a few years after I started working with DEOHS in 2007 in order to become more familiar with it. I find Linux to be easier to use (without handicapping me) and therefore I am more productive using it. Somewhere along the line the other popular operating systems were so "tuned" for the absolute beginner, that they actually became harder to use for someone with even a modest degree of experience. With each release of Windows, for example, I have to go through more clicks, menus, and windows to get to settings I want to change or attributes I want to see. And with Linux I can manage almost all of the software installation and downloads from one tool (of my choice), instead of having to search the internet for each and every application. And it is free. (Okay, no more soapbox. :)
