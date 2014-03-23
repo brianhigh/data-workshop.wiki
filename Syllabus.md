@@ -333,9 +333,9 @@ See also:
 
 * [R tempfile](http://www.inside-r.org/r-doc/base/tempfile)
 * [R USArrests](http://www.inside-r.org/r-doc/datasets/USArrests)
+* [R Data Sets](http://www.sampledata.org/numerical-analysis-software/r-datasets)
 * [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
 * [Command Line Shell For SQLite ](https://www.sqlite.org/sqlite.html)
-
 
 ### Session 8: Mobile Data Collection
 1. ODK Collect (Android App) and Aggregate (Server)
