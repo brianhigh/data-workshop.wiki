@@ -3,6 +3,8 @@
 This is a tentative schedule for a collaborative, hands-on course
 in data management for academic scientific research projects.
 
+Please see the [rationale](wiki/Course-Rationale) page for why we are running this course.
+
 We will use a casual, study group approach for *Guerrilla Education*: 
 No tuition, no tests, no grades, no credits - just fun and learning!
 
