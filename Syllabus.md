@@ -116,8 +116,8 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [Databases and SQL](https://www.youtube.com/watch?v=SVV7HjKmFY4)
 * [ERD Training](https://www.youtube.com/watch?v=-fQ-bRllhXc)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
-* [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
+* [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
 
 ### Session 4: Building Database Tables
 1. Defining data types and constraints
@@ -175,6 +175,29 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 7. See also:
 
 * [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
+
+
+Example: Running a SQL query of Firefox history from R...
+```
+install.packages("RSQLite")
+library(RSQLite)
+hist <- dbConnect(SQLite(),'places.sqlite')
+> dbListTables(hist)
+ [1] "moz_anno_attributes" "moz_annos"           "moz_bookmarks"      
+ [4] "moz_bookmarks_roots" "moz_favicons"        "moz_historyvisits"  
+ [7] "moz_hosts"           "moz_inputhistory"    "moz_items_annos"    
+[10] "moz_keywords"        "moz_places"          "sqlite_sequence"    
+[13] "sqlite_stat1"       
+> dbListFields(hist,'moz_places')
+ [1] "id"              "url"             "title"           "rev_host"       
+ [5] "visit_count"     "hidden"          "typed"           "favicon_id"     
+ [9] "frecency"        "last_visit_date" "guid"           
+> dbGetQuery(hist,'SELECT substr(url,0,26) as link,frecency from moz_places where link like "http%" order by frecency desc limit 3')
+                            link frecency
+1     https://www.google.com/     2100
+2  http://www.washington.edu/     2000
+3    http://www.slashdot.org/      150
+```
 
 ### Session 8: Mobile Data Collection
 1. ODK Collect (Android App) and Aggregate (Server)
