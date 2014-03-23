@@ -36,7 +36,7 @@ We will not have time to review much of this material during our workshops. Inst
 
 For a more in-depth coverage of database design and SQL, please consider (optional):
 
-* [Relational DB Design ..., 3rd ed.](http://www.amazon.com/dp/0123747309)
+* [Relational Database Design and Implementation, Third Edition: Clearly Explained, 3rd ed.](http://www.amazon.com/dp/0123747309)
 * [SQL Clearly Explained, 3rd ed.](http://www.amazon.com/dp/0123756979)
 
 ... both by Jan L. Harrington, who really does "clearly explain" things.
