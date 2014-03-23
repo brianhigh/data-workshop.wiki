@@ -26,11 +26,11 @@ Practical Computing for Biologists
 * http://www.sinauer.com/catalog/biology/practical-computing-for-biologists.html
 * http://www.amazon.com/dp/0878933913
 
-The handy reference tables from appendices can be downloaded freely here:
+The handy reference tables from the appendices can be downloaded freely here:
 
 * http://practicalcomputing.org/files/PCfB_Appendices.pdf
 
-We will not, have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. The chapter on relational databases will be covered in our workshops, however, and expanded upon with material from other sources.
+We will not have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. We will have some time in our meetings to answer questions about these topics. The chapter on relational databases will be covered in our workshops, however, and expanded upon with material from other sources.
    
 Most other course materials will be available freely over the Internet. 
 Some resources, however, will be accessed as eBooks* through the Seattle
