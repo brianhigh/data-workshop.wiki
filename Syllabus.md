@@ -19,7 +19,7 @@ items (i.e., "homework") to prepare for the next meeting.
 50 min.
 ```
 
-We will be using the following as a textbook for our workshops:
+We will be using the following as a textbook for our workshop sessions:
 
 Practical Computing for Biologists
 
@@ -29,6 +29,8 @@ Practical Computing for Biologists
 The handy reference tables from appendices can be downloaded freely here:
 
 * http://practicalcomputing.org/files/PCfB_Appendices.pdf
+
+We will not, have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. The chapter on relational databases will be covered in our workshops, however, and expanded upon with material from other sources.
    
 Most other course materials will be available freely over the Internet. 
 Some resources, however, will be accessed as eBooks* through the Seattle
