@@ -1,0 +1,129 @@
+1. Embedding SQL in other environments (Stata, R, etc.)
+2. Using a SQL query to populate a data structure
+3. Examples with RStudio and Stata
+4. HoE: Try embedded SQL with R, Stata, SAS, SPSS, Python, etc.
+5. Discussion
+6. Action Items (readings, videos and tasks)
+7. See also:
+
+* [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
+
+***
+
+## Examples
+
+### Example 1: Running a SQL query of Firefox history from R
+
+```
+install.packages("RSQLite")
+library(RSQLite)
+hist <- dbConnect(SQLite(),'places.sqlite')
+> dbListTables(hist)
+ [1] "moz_anno_attributes" "moz_annos"           "moz_bookmarks"      
+ [4] "moz_bookmarks_roots" "moz_favicons"        "moz_historyvisits"  
+ [7] "moz_hosts"           "moz_inputhistory"    "moz_items_annos"    
+[10] "moz_keywords"        "moz_places"          "sqlite_sequence"    
+[13] "sqlite_stat1"       
+> dbListFields(hist,'moz_places')
+ [1] "id"              "url"             "title"           "rev_host"       
+ [5] "visit_count"     "hidden"          "typed"           "favicon_id"     
+ [9] "frecency"        "last_visit_date" "guid"           
+> dbGetQuery(hist,'SELECT substr(url,0,26) as link,frecency from moz_places where link like "http%" order by frecency desc limit 3')
+                         link frecency
+1     https://www.google.com/     2100
+2  http://www.washington.edu/     2000
+3    http://www.slashdot.org/      150
+```
+
+See also:
+
+* [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
+* [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
+
+### Example 2: Using R to create a database from a "data.frame"
+
+We will be running this SQL command:
+
+```sql
+SELECT row_names AS State, Murder, Assault, 
+   ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio 
+FROM arrests 
+ORDER BY MurderAssaultRatio DESC 
+LIMIT 10
+```
+
+Here is how we will create the database and run the query in R.
+
+```
+> str(USArrests)
+'data.frame':	50 obs. of  4 variables:
+ $ Murder  : num  13.2 10 8.1 8.8 9 7.9 3.3 5.9 15.4 17.4 ...
+ $ Assault : int  236 263 294 190 276 204 110 238 335 211 ...
+ $ UrbanPop: int  58 48 80 50 91 78 77 72 80 60 ...
+ $ Rape    : num  21.2 44.5 31 19.5 40.6 38.7 11.1 15.8 31.9 25.8 ...
+> library("RSQLite")
+Loading required package: DBI
+> drv <- dbDriver("SQLite")
+> sqlfile <- tempfile(tmpdir="~", fileext=".sqlite")
+> sqlfile
+[1] "~/file1ea87682fba.sqlite"
+> con <- dbConnect(drv, dbname = sqlfile)
+> data(USArrests)
+> dbWriteTable(con, "arrests", USArrests)[1] TRUE
+> system("file ~/file1ea87682fba.sqlite")
+/home/brianhigh/file1ea87682fba.sqlite: SQLite 3.x database
+> system("sqlite3 ~/file1ea87682fba.sqlite .dump | grep -A6 '^CREATE TABLE arrests'")
+CREATE TABLE arrests 
+( row_names TEXT,
+	Murder REAL,
+	Assault INTEGER,
+	UrbanPop INTEGER,
+	Rape REAL 
+);
+> dbGetQuery(con, "SELECT COUNT(*) FROM arrests")[1, ]
+[1] 50
+> dbListTables(con)
+[1] "arrests"
+> dbListFields(con, "arrests")
+[1] "row_names" "Murder"    "Assault"   "UrbanPop"  "Rape"     
+> dbGetQuery(con, "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10")
+           State Murder Assault MurderAssaultRatio
+1         Hawaii    5.3      46               11.5
+2       Kentucky    9.7     109                8.9
+3        Georgia   17.4     211                8.2
+4      Tennessee   13.2     188                7.0
+5  West Virginia    5.7      81                7.0
+6        Indiana    7.2     113                6.4
+7          Texas   12.7     201                6.3
+8      Louisiana   15.4     249                6.2
+9    Mississippi   16.1     259                6.2
+10          Ohio    7.3     120                6.1
+```
+
+And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement. First we will set `.header on`, `.mode column`, and `.width 15` so that the formatting of the output will be similar. We do this with an "init file" which we will create with `echo`, which is a shell command that sends a text string to a file. The commands look like this:
+
+```
+brianhigh@twisty:~$ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
+brianhigh@twisty:~$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
+-- Loading resources from sqlite.init
+State            Murder      Assault     MurderAssaultRatio
+---------------  ----------  ----------  ------------------
+Hawaii           5.3         46          11.5              
+Kentucky         9.7         109         8.9               
+Georgia          17.4        211         8.2               
+Tennessee        13.2        188         7.0               
+West Virginia    5.7         81          7.0               
+Indiana          7.2         113         6.4               
+Texas            12.7        201         6.3               
+Louisiana        15.4        249         6.2               
+Mississippi      16.1        259         6.2               
+Ohio             7.3         120         6.1
+```
+
+See also:
+
+* [R tempfile](http://www.inside-r.org/r-doc/base/tempfile)
+* [R USArrests](http://www.inside-r.org/r-doc/datasets/USArrests)
+* [R Data Sets](http://www.sampledata.org/numerical-analysis-software/r-datasets)
+* [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
+* [Command Line Shell For SQLite ](https://www.sqlite.org/sqlite.html)
