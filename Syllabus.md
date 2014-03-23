@@ -179,7 +179,8 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
 
 
-Example: Running a SQL query of Firefox history from R...
+####Example 1: Running a SQL query of Firefox history from R
+
 ```
 install.packages("RSQLite")
 library(RSQLite)
@@ -200,6 +201,58 @@ hist <- dbConnect(SQLite(),'places.sqlite')
 2  http://www.washington.edu/     2000
 3    http://www.slashdot.org/      150
 ```
+
+See also:
+
+* [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
+* [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
+
+#### Example 2: Using R to create a database from a "data.frame"
+
+```
+> str(USArrests)
+'data.frame':	50 obs. of  4 variables:
+ $ Murder  : num  13.2 10 8.1 8.8 9 7.9 3.3 5.9 15.4 17.4 ...
+ $ Assault : int  236 263 294 190 276 204 110 238 335 211 ...
+ $ UrbanPop: int  58 48 80 50 91 78 77 72 80 60 ...
+ $ Rape    : num  21.2 44.5 31 19.5 40.6 38.7 11.1 15.8 31.9 25.8 ...
+> library("RSQLite")
+Loading required package: DBI
+> drv <- dbDriver("SQLite")
+> sqlfile <- tempfile(tmpdir="~", fileext=".sqlite")
+> sqlfile
+[1] "~/file1ea87682fba.sqlite"
+> con <- dbConnect(drv, dbname = sqlfile)
+> data(USArrests)
+> dbWriteTable(con, "arrests", USArrests)[1] TRUE
+> system("file ~/file1ea87682fba.sqlite")
+/home/brianhigh/file1ea87682fba.sqlite: SQLite 3.x database
+> dbGetQuery(con, "SELECT COUNT(*) FROM arrests")[1, ]
+[1] 50
+> dbListTables(con)
+[1] "arrests"
+> dbListFields(con, "arrests")
+[1] "row_names" "Murder"    "Assault"   "UrbanPop"  "Rape"     
+> dbGetQuery(con, "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10")
+           State Murder Assault MurderAssaultRatio
+1         Hawaii    5.3      46               11.5
+2       Kentucky    9.7     109                8.9
+3        Georgia   17.4     211                8.2
+4      Tennessee   13.2     188                7.0
+5  West Virginia    5.7      81                7.0
+6        Indiana    7.2     113                6.4
+7          Texas   12.7     201                6.3
+8      Louisiana   15.4     249                6.2
+9    Mississippi   16.1     259                6.2
+10          Ohio    7.3     120                6.1
+```
+
+See also:
+
+* [R tempfile](http://www.inside-r.org/r-doc/base/tempfile)
+* [R USArrests](http://www.inside-r.org/r-doc/datasets/USArrests)
+* [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
+
 
 ### Session 8: Mobile Data Collection
 1. ODK Collect (Android App) and Aggregate (Server)
