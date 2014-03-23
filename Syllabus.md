@@ -193,7 +193,7 @@ hist <- dbConnect(SQLite(),'places.sqlite')
  [5] "visit_count"     "hidden"          "typed"           "favicon_id"     
  [9] "frecency"        "last_visit_date" "guid"           
 > dbGetQuery(hist,'SELECT substr(url,0,26) as link,frecency from moz_places where link like "http%" order by frecency desc limit 3')
-                            link frecency
+                         link frecency
 1     https://www.google.com/     2100
 2  http://www.washington.edu/     2000
 3    http://www.slashdot.org/      150
