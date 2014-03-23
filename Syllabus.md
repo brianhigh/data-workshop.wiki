@@ -139,6 +139,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [SQL Integrity Constraints](http://beginner-sql-tutorial.com/sql-integrity-constraints.htm)
 * [Database Schema](https://en.wikipedia.org/wiki/Database_schema)
 * [Schema](http://www.webopedia.com/TERM/S/schema.html)
+* [SQLite vs MySQL vs PostgreSQL: A Comparison Of Relational Database Management Systems](https://www.digitalocean.com/community/articles/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems)
 
 ### Session 5: Database Applications
 1. Data entry forms, "business logic", and reports
