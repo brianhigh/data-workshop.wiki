@@ -1,0 +1,17 @@
+1. Types of data systems: different types, pluses and minuses, examples
+2. Sidebar: Most interactive websites are "database-driven" ([Google](http://research.google.com/archive/bigtable.html), [Facebook](http://www.techthebest.com/2011/11/29/technology-used-in-facebook/), [Twitter](http://www.computerweekly.com/news/1280093980/Twitter-gets-new-back-end-search-architecture), etc.)
+3. Databases (manageable, scalable) versus spreadsheets (convenient)
+4. Sidebar: File types, line-endings, human/computer readable formats, and text editors
+5. Data System Requirements: Capacity Planning, Modes of Access, Security
+6. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) 
+[SQLShare](http://escience.washington.edu/sqlshare), 
+[Google Fusion Tables](https://www.google.com/fusiontables), 
+[YQL Data Tables](http://www.datatables.org/)
+7. Discussion
+8. Action Items (readings, videos and tasks)
+9. See also: 
+
+* [DailyViz Fusion Tables Examples](http://thedailyviz.com/tag/google-fusion-tables/)
+* [Topics in Data Management](http://en.wikipedia.org/wiki/Data_management#Topics_in_Data_Management)
+* [*That* information, *These* data?](http://en.wikipedia.org/wiki/Data#Usage_in_English)
+* [Is "Data" Singular or Plural?](http://www.quickanddirtytips.com/education/grammar/is-data-singular-or-plural?page=all)
