@@ -194,7 +194,7 @@ ORDER BY TimeStamp DESC
 LIMIT 3;
 ```
 
-In both cases, you will see output similar to this in `sqlite3` (with `.width 50`):
+In both cases, you will see output similar to this in `sqlite3` (with `.header on`, `.mode column` and `.width 50`):
 
 ```
 URL                                                 TimeStamp          
