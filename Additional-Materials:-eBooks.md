@@ -1,4 +1,4 @@
-For this course, some materials will be accessed as eBooks* through the Seattle
+For this course, some materials will be accessed as eBooks through the Seattle
 Public Library. If you do not already have a SPL card, you can register
 to get one here (restrictions apply):
 
