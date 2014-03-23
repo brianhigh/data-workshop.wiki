@@ -120,6 +120,7 @@ or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
 * [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
+* [SANS Google Chrome Forensics](http://digital-forensics.sans.org/blog/2010/01/21/google-chrome-forensics/)
 
 ### Session 4: Building Database Tables
 1. Defining data types and constraints
