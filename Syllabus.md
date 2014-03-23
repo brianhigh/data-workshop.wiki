@@ -255,6 +255,25 @@ CREATE TABLE arrests
 10          Ohio    7.3     120                6.1
 ```
 
+And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement:
+
+```
+brianhigh@twisty:~$ echo -e ".header on\n.mode column" > sqlite.init
+brianhigh@twisty:~$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
+-- Loading resources from sqlite.init
+State       Murder      Assault     MurderAssaultRatio
+----------  ----------  ----------  ------------------
+Hawaii      5.3         46          11.5              
+Kentucky    9.7         109         8.9               
+Georgia     17.4        211         8.2               
+Tennessee   13.2        188         7.0               
+West Virgi  5.7         81          7.0               
+Indiana     7.2         113         6.4               
+Texas       12.7        201         6.3               
+Louisiana   15.4        249         6.2               
+Mississipp  16.1        259         6.2               
+Ohio        7.3         120         6.1    
+```
 See also:
 
 * [R tempfile](http://www.inside-r.org/r-doc/base/tempfile)
