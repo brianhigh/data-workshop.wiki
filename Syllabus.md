@@ -5,7 +5,7 @@ in data management for academic scientific research projects.
 
 Please see the [rationale](Course-Rationale) page for why we are running this course. You may also wish to view some [participant profiles](Participant-Profiles) to get an idea of who might want to be involved in a course like this.
 
-We will use a casual, study group approach for *Guerrilla Education*: 
+We will use a casual, study-group or workshop *Guerrilla Education* approach: 
 No tuition, no tests, no grades, no credits - just fun and learning!
 
 We will meet once a week for a presentation and workshop, followed by
