@@ -1,6 +1,6 @@
 ## Experiences from a University Department (UW DEOHS)
 
-Researchers in our department may discover they have difficulty managing data for three reasons:
+Researchers in [our department](http://deohs.washington.edu/) may discover they have difficulty managing data for three reasons:
 
 * Popular tools such as Excel spreadsheets can become overburdened with large amounts of data.
 * Collaboration can be difficult when you need to share, import, and export data of different formats.
