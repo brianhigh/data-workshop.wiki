@@ -274,11 +274,36 @@ Louisiana   15.4        249         6.2
 Mississipp  16.1        259         6.2               
 Ohio        7.3         120         6.1    
 ```
+You will notice that the longer state names are truncated. A simple way to fix this is to use a longer column name. Here we will try this variation from within the SQLite command shell.
+
+```
+brianhigh@twisty:~$ sqlite3 ~/file1ea87682fba.sqlite
+SQLite version 3.7.9 2011-11-01 00:52:41
+Enter ".help" for instructions
+Enter SQL statements terminated with a ";"
+sqlite> .head on
+sqlite> .mode column
+sqlite> SELECT row_names AS StateFullName, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10;
+StateFullName  Murder      Assault     MurderAssaultRatio
+-------------  ----------  ----------  ------------------
+Hawaii         5.3         46          11.5              
+Kentucky       9.7         109         8.9               
+Georgia        17.4        211         8.2               
+Tennessee      13.2        188         7.0               
+West Virginia  5.7         81          7.0               
+Indiana        7.2         113         6.4               
+Texas          12.7        201         6.3               
+Louisiana      15.4        249         6.2               
+Mississippi    16.1        259         6.2               
+Ohio           7.3         120         6.1
+```
+
 See also:
 
 * [R tempfile](http://www.inside-r.org/r-doc/base/tempfile)
 * [R USArrests](http://www.inside-r.org/r-doc/datasets/USArrests)
 * [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
+* [Command Line Shell For SQLite ](https://www.sqlite.org/sqlite.html)
 
 
 ### Session 8: Mobile Data Collection
