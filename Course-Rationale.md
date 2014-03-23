@@ -1,4 +1,4 @@
-## Experiences from a University Department (UW DEOHS)
+### Experiences from a University Department (UW DEOHS)
 
 Researchers in [our department](http://deohs.washington.edu/) may discover they have difficulty managing data for three reasons:
 
@@ -8,19 +8,19 @@ Researchers in [our department](http://deohs.washington.edu/) may discover they 
 
 These problems can be addressed successfully through the use of appropriate tools and sufficient training in the use of those tools. We will illustrate this with a case study (based on a true story).
 
-## A. Case Study: Needing Help
+### A. Case Study: Needing Help
 
 A new researcher has come to the department to begin a new project. She will be working with heath and environmental data and will perform statistical analysis on these data. In her education or her previous work, she had used a statistics program like Stata, SPSS, or SAS. Starting with the environmental data she opens her statistics program and discovers she cannot read the data files and there is no import function or conversion tool available for those files, since the format is non-standard.
 
 So, she spends a few days or weeks working on an import script in her statistics program and is finally able to import the data. Running her program, it takes several days to import all of the data. Once it is imported, the statistics program becomes too slow to use, as the data have consumed all of the computer's memory. Adding enough extra memory to fill all available slots in the computer helps a little, but not enough. A simple query of the data still takes several hours to run.
 
-## B. Case Study: Getting Help
+### B. Case Study: Getting Help
 
 She decides to ask a friend for help. The friend, one of her collaborators, looks at the raw data and her import script and realizes the code could have been much shorter, simpler, and easier to debug, had she used standard language features like loops and functions to minimize copy-and-paste coding. Secondly, the friend sees that the script tries to read all of the data into memory, all at once, before it begins to convert the format of each data record. Realizing that each line of raw data can be converted independently of the other lines, the friend recommends re-coding the script to read in data, only one line at a time, convert it using a function, then write the output to a separate file, all of this taking place within a program loop.
 
 While the data can be read very quickly this way, the system is still slow at performing queries on the output file. The researcher is also unsure how this file can be linked with her health data records. So the two of them investigate the possibility of using a database to store and link the data, as a "back end" to the statistics program. After getting help setting up this database, they find queries take only seconds, or at most a few minutes, data sets can easily be linked to other data, and now her collaborators can also access the database simultaneously through the network, so they can all use the data without interfering with each other, even though they each use different statistics programs.
 
-## C. Where to Get Help
+### C. Where to Get Help
 
 While DEOHS offers computing support, we are not staffed adequately to manage everyone's data -- i.e., creating programs and databases for each research project and supporting those customized tools throughout the life of the project. What we can do is provide some consultation and pointers to help you manage your own databases and code.
 
@@ -36,7 +36,7 @@ Also consider using a different application if you find the user community frequ
 
 Secondly, invest some time in data management training. Learn the basics of relational database technology and the nearly-universal SQL database language. While you can learn the basics from books and tutorials on the web, we encourage you to take a course or two on the subject. These are valuable skills for all technical fields and having them will enhance your career.
 
-## D. Data Management Courses
+### D. Data Management Courses
 
 You may find training specific to a particular software application offered directly by the software manufacturer. However, a more general and widely-applicable background in data management may be obtained from taking courses offered locally here at the UW, through nearby community colleges, or online through "distance learning" offerings.
 
