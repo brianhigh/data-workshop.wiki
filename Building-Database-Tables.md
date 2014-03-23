@@ -21,7 +21,7 @@
 
 ### Example 1: Creating a PostgreSQL table with a script
 
-We will create a private schema and create a new table in it. Then we will add some records to the table. Here is the script which does all of this, saved as the file "roster.sql", and assuming my own user-id is `myuser`:
+We will create a new `private` *schema* (and destroy any old one with the same name) and create a new table in it. Then we will add some records to the table. Here is the script which does all of this, saved as the file "roster.sql", and assuming my own user-id is `myuser`:
 
 ```sql
 -- Schema: "private"
