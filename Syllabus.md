@@ -59,7 +59,7 @@ Participants in this course should expect to learn:
 Exact topics, exercises, dates and times TBD.
 
 ### Session 1: Data System Essentials
-1. Types of data systems: what they are, different types, pluses and minuses
+1. Types of data systems: different types, pluses and minuses, examples
 2. Sidebar: Most interactive websites are "database-driven" ([Google](http://research.google.com/archive/bigtable.html), [Facebook](http://www.techthebest.com/2011/11/29/technology-used-in-facebook/), [Twitter](http://www.computerweekly.com/news/1280093980/Twitter-gets-new-back-end-search-architecture), etc.)
 3. Databases (manageable, scalable) versus spreadsheets (convenient)
 4. Sidebar: File types, line-endings, human/computer readable formats, and text editors
