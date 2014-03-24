@@ -142,7 +142,21 @@ ORDER BY "MurderAssaultRatio" DESC
 LIMIT 10
 ```
 
-You will notice that we had to quote the column names, the underscore (_) in "row.names" has been replaced by a period (.) and we had to CAST the percentage calculation result. Also, we have to refer to the table as `private.arrests` since we are creating it in our `private` schema. Using this schema is more secure, as the default schema is `public`. However, it will make the commands a little more complex. You will also see, below, how the database connection is a little more complex than with SQLite.
+You will notice that we had to quote the column names, the underscore (_) in "row.names" has been replaced by a period (.) and we had to CAST the percentage calculation result. Also, we have to refer to the table as `private.arrests` since we are creating it in our `private` schema. Using this schema is more secure, as the default schema is `public`. However, it will make the commands a little more complex. 
+
+Since the `private` schema may not already exist, you may wish to run these commands from the `psql` utility first. This should only need to be done once.
+
+```sql
+$ psql "sslmode=require"
+psql (9.1.12)
+Type "help" for help.
+
+MyUsername=> CREATE SCHEMA private AUTHORIZATION MyUsername;
+ERROR:  schema "private" already exists
+MyUsername=> \q
+```
+
+You will also see, below, how the database connection is a little more complex than with SQLite.
 
 ```
 > data("USArrests")
@@ -185,7 +199,7 @@ If we connect from another host, we have to embed our database password in our c
 Interestingly, it is a lot less work to run from the PostgreSQL command-line utility.
 
 ```bash
-$ psql
+$ psql "sslmode=require"
 psql (9.1.12)
 Type "help" for help.
 
