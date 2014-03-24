@@ -26,3 +26,4 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [LabVIEW Graphical Programming Cookbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/ide/9781782171409?bookview=overview)
 * [MATLAB for Neuroscientists, 2nd Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/computer-aided-engineering/9780123838360)
 * [Web2py Application Development Cookbook](http://seattle.bibliocommons.com/item/show/2829329030_web2py_application_development_cookbook)
+* [http://seattle.bibliocommons.com/item/show/2953435030_instant_django_15_application_development_starter](http://seattle.bibliocommons.com/item/show/2953435030_instant_django_15_application_development_starter)
