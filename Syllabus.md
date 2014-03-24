@@ -40,7 +40,7 @@ We will not have time to review much of this material during our workshops. Inst
 
 Sadly, we will have to skip the middle section of the book which is about programming with the Python language. It is a great language choice for the book and for your data work, but we simply do not have time to cover this topic. We encourage you to consider [learning Python](https://www.youtube.com/watch?v=RrPZza_vZ3w), along with R, if you do not already know those two important data science languages. 
 
-#### Optional Database and SQL Books
+#### Optional "Clearly Explained" Database Books
 
 For a more in-depth coverage of database design and SQL, please consider (optional):
 
