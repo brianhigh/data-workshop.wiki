@@ -8,3 +8,5 @@
 8. See also:
 
 * [Shiny](http://www.rstudio.com/shiny/)
+* [Pillars of Python: Six Python Web frameworks compared](http://www.infoworld.com/d/application-development/pillars-python-six-python-web-frameworks-compared-169442)
+* [Comparison of web application frameworks]https://en.wikipedia.org/wiki/Comparison_of_web_application_frameworks)
