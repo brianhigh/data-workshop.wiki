@@ -72,7 +72,7 @@ Loading required package: DBI
 > data(USArrests)
 > dbWriteTable(con, "arrests", USArrests)[1] TRUE
 > system("file ~/file1ea87682fba.sqlite")
-/home/brianhigh/file1ea87682fba.sqlite: SQLite 3.x database
+/home/MyUsername/file1ea87682fba.sqlite: SQLite 3.x database
 > system("sqlite3 ~/file1ea87682fba.sqlite .dump | grep -A6 '^CREATE TABLE arrests'")
 CREATE TABLE arrests 
 ( row_names TEXT,
@@ -103,8 +103,8 @@ CREATE TABLE arrests
 
 And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement. First we will set `.header on`, `.mode column`, and `.width 15` so that the formatting of the output will be similar. We do this with an "init file" which we will create with `echo`, which is a shell command that sends a text string to a file. The commands look like this:
 ```
-brianhigh@twisty:~$ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
-brianhigh@twisty:~$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
+$ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
+$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
 -- Loading resources from sqlite.init
 State            Murder      Assault     MurderAssaultRatio
 ---------------  ----------  ----------  ------------------
