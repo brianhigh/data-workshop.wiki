@@ -206,3 +206,8 @@ high=> SELECT "row.names" AS "State", "Murder", "Assault", ROUND(CAST(100 * "Mur
 
 high=> \q
 ```
+
+See also:
+
+* [RPostgreSQL](http://cran.r-project.org/web/packages/RPostgreSQL/index.html)
+* [PostgreSQL 9.1 Manual](http://www.postgresql.org/docs/9.1/static/index.html)
