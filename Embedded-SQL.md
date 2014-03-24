@@ -203,7 +203,7 @@ $ psql "sslmode=require"
 psql (9.1.12)
 Type "help" for help.
 
-high=> SELECT "row.names" AS "State", "Murder", "Assault", ROUND(CAST(100 * "Murder" / "Assault" AS NUMERIC), 1) AS "MurderAssaultRatio" FROM private.arrests ORDER BY "MurderAssaultRatio" DESC LIMIT 10;
+MyUsername=> SELECT "row.names" AS "State", "Murder", "Assault", ROUND(CAST(100 * "Murder" / "Assault" AS NUMERIC), 1) AS "MurderAssaultRatio" FROM private.arrests ORDER BY "MurderAssaultRatio" DESC LIMIT 10;
      State     | Murder | Assault | MurderAssaultRatio 
 ---------------+--------+---------+--------------------
  Hawaii        |    5.3 |      46 |               11.5
@@ -218,7 +218,7 @@ high=> SELECT "row.names" AS "State", "Murder", "Assault", ROUND(CAST(100 * "Mur
  Ohio          |    7.3 |     120 |                6.1
 (10 rows)
 
-high=> \q
+MyUsername=> \q
 ```
 
 See also:
