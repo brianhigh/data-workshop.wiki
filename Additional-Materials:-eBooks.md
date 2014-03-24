@@ -24,3 +24,4 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Git - Version Control for Everyone](http://seattle.bibliocommons.com/item/show/2937299030_git_-_version_control_for_everyone)
 * [LabVIEW Graphical Programming Cookbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/ide/9781782171409?bookview=overview)
 * [MATLAB for Neuroscientists, 2nd Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/computer-aided-engineering/9780123838360)
+* [Web2py Application Development Cookbook](http://seattle.bibliocommons.com/item/show/2829329030_web2py_application_development_cookbook)
