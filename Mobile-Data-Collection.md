@@ -7,4 +7,5 @@
 7. See also:
 
 * [ODK](http://opendatakit.org/)
-* [ODK Brief Intro Video](https://www.youtube.com/watch?v=HqqUdfz9Uyc)
+* [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0
+
