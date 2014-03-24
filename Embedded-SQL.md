@@ -198,7 +198,7 @@ If we connect from another host, we have to embed our database password in our c
 
 Interestingly, it is a lot less work to run from the PostgreSQL command-line utility.
 
-```bash
+```sql
 $ psql "sslmode=require"
 psql (9.1.12)
 Type "help" for help.
