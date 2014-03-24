@@ -1,4 +1,3 @@
-
 ### Participants
 
 #### Participant A
@@ -66,5 +65,5 @@ delve deeper for a more complete understanding?
 
 What sorts of near-term deadlines do you have regarding the processing of your data?
 
-> Since I will be here to help others, my intention is to provide some training and guidance on the topics which will help you meet your deadlines. I often see people waste a lot of time and get very frustrated with inadequate or inefficient tools, and this distresses me. I want to help people find slick, elegant solutions that are labor-saving, scalable, and reusable. When people discover how easy (and powerful) these sorts methods can be, they become inspired and unstoppable. I wonder why these (text-processing and data management) techniques are not generally taught in (health/biology) science graduate programs. Since all research involves data, an increasing amount of it, why don't programs that train researchers, include data management content? Ultimately, we need to address this serious gap, and I hope our experiment this quarter will help lay some groundwork. So, my "deadline" is: The sooner the better!
+> Since I will be here to help others, my intention is to provide some training and guidance on the topics which will help you meet your deadlines. I often see people waste a lot of time and get very frustrated with inadequate or inefficient tools, and this distresses me. I want to help people find slick, elegant solutions that are labor-saving, scalable, and reusable. When people discover how easy (and powerful) these methods can be, they become inspired and unstoppable. I wonder why these (text-processing and data management) techniques are not generally taught in science graduate programs. Since all research involves data, an increasing amount of it, why don't programs that train researchers, include data management content? We are in the midst of a data revolution and the quantity is exploding exponentially. Who will have the skills to analyse this much information? Everyone talks about "The Cloud" and "Big Data". But what are we doing to prepare students for these developments? Ultimately, we need to address this serious gap, and I hope our experiment this quarter will help lay some groundwork. So, my "deadline" is: The sooner the better!
 
