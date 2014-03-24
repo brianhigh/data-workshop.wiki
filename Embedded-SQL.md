@@ -52,7 +52,7 @@ ORDER BY MurderAssaultRatio DESC
 LIMIT 10
 ```
 
-Our query will `SELECT` the top-ten states having the highest ratio of murders to assaults, which we will report as a percentage. This sort of analysis is may lead to further [inquiries](http://www.nola.com/crime/index.ssf/2013/05/new_orleans_crime_stats_analys.html) about which state may have a "murder problem", a "reporting problem", or a "legal system problem".
+Our query will `SELECT` the top-ten states having the highest ratio of murders to assaults, which we will report as a percentage. This sort of analysis is may lead to [further](http://www.bjs.gov/index.cfm?ty=dcdetail&iid=245) [inquiries](http://www.nola.com/crime/index.ssf/2013/05/new_orleans_crime_stats_analys.html) about which state may have a "murder problem" or a "reporting problem".
 
 Here is how we will create the database and run the query in R.
 
