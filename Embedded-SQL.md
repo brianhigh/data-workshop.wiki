@@ -55,6 +55,7 @@ LIMIT 10
 Here is how we will create the database and run the query in R.
 
 ```
+> data("USArrests")
 > str(USArrests)
 'data.frame':	50 obs. of  4 variables:
  $ Murder  : num  13.2 10 8.1 8.8 9 7.9 3.3 5.9 15.4 17.4 ...
@@ -101,7 +102,6 @@ CREATE TABLE arrests
 ```
 
 And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement. First we will set `.header on`, `.mode column`, and `.width 15` so that the formatting of the output will be similar. We do this with an "init file" which we will create with `echo`, which is a shell command that sends a text string to a file. The commands look like this:
-
 ```
 brianhigh@twisty:~$ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
 brianhigh@twisty:~$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
@@ -127,3 +127,43 @@ See also:
 * [R Data Sets](http://www.sampledata.org/numerical-analysis-software/r-datasets)
 * [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
 * [Command Line Shell For SQLite ](https://www.sqlite.org/sqlite.html)
+
+### Example 3: Connecting to PostgreSQL, Creating a Table, and Running a Query
+
+Here we will create the same table and run the same query as in the last example, but using PostgreSQL from the same host the as database server runs on. (See the comment in the code for connecting from another host.)
+
+```
+> data("USArrests")
+> str(USArrests)
+'data.frame':	50 obs. of  4 variables:
+ $ Murder  : num  13.2 10 8.1 8.8 9 7.9 3.3 5.9 15.4 17.4 ...
+ $ Assault : int  236 263 294 190 276 204 110 238 335 211 ...
+ $ UrbanPop: int  58 48 80 50 91 78 77 72 80 60 ...
+ $ Rape    : num  21.2 44.5 31 19.5 40.6 38.7 11.1 15.8 31.9 25.8 ...
+> library(RPostgreSQL)
+Loading required package: DBI
+> drv <- dbDriver("PostgreSQL")
+> con <- dbConnect(drv)
+
+# Or, if you are connecting from another host...
+# con <- dbConnect(drv,host="plasmid",user="YourUsername", password="YourPassword")
+
+> dbWriteTable(con, c("private","arrests"), USArrests)
+[1] TRUE
+> rs <- dbSendQuery(con, 'SELECT "row.names" AS "State", "Murder", "Assault", round(CAST(100 * "Murder" / "Assault" AS NUMERIC), 1) AS "MurderAssaultRatio" FROM private.arrests ORDER BY "MurderAssaultRatio" DESC LIMIT 10')
+> df <- fetch(rs, n = 10)
+> df
+           State Murder Assault MurderAssaultRatio
+1         Hawaii    5.3      46               11.5
+2       Kentucky    9.7     109                8.9
+3        Georgia   17.4     211                8.2
+4  West Virginia    5.7      81                7.0
+5      Tennessee   13.2     188                7.0
+6        Indiana    7.2     113                6.4
+7          Texas   12.7     201                6.3
+8      Louisiana   15.4     249                6.2
+9    Mississippi   16.1     259                6.2
+10          Ohio    7.3     120                6.1
+> dbClearResult(rs)
+[1] TRUE
+```
