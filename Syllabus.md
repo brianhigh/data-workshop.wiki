@@ -32,7 +32,9 @@ The handy reference tables from the appendices can be downloaded freely here:
 
 * http://practicalcomputing.org/files/PCfB_Appendices.pdf
 
-We will not have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. We will have some time in our meetings to answer questions about these topics. The chapter on relational databases will be covered in our workshops, however, and expanded upon with material from other sources.
+We will not have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. We will have some time in our meetings to answer questions about these topics. 
+
+We will skip the middle section of the book which is about programming with the Python language. It is a great language choice for the book and for your data work, but we simply do not have time to cover this topic. We encourage you to consider learning Python, along with R, if you do not already know those two important data science languages. The chapter on relational databases, however, will be covered in our workshops, however, and expanded upon with material from other sources.
 
 For a more in-depth coverage of database design and SQL, please consider (optional):
 
@@ -57,8 +59,8 @@ Participants in this course should expect to learn:
 * How to determine project requirements and anticipate disk, memory and processing needs
 * The basics of data security in networked environments
 * Practical skills in managing, converting, and processing data files
-* Familiarity with and working knowledge of command-line-interface (CLI) skills
-* Basic database programming skills using the SQL language
+* How to use a command-line-interface (CLI), such as the Bash, R, and SQL interactive consoles
+* Basic database programming using the SQL language
 * How to design and implement a relational database
 * How to connect to and use a database from various statistical applications
 * How websites are built on (and from) database systems (and other web technologies)
