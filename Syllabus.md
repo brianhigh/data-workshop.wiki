@@ -21,6 +21,8 @@ items (i.e., "homework") to prepare for the next meeting.
 50 min.
 ```
 
+### Textbook
+
 We will be using the following as a textbook for our workshop sessions:
 
 Practical Computing for Biologists
@@ -34,7 +36,7 @@ The handy reference tables from the appendices can be downloaded freely here:
 
 We will not have time to review much of this material during our workshops. Instead we will be assigning readings from this text and will refer to (and use) the information and techniques described in the text. Ideally, this material would have already been covered in a previous course, as it lays a foundation in computer skills needed for data management and analysis. These skills include navigating filesystems, use of a command-line interface (CLI) known as the "shell" (Terminal), matching text with regular expressions, creating data pipelines, shell scripting, and installing software. We will have some time in our meetings to answer questions about these topics. 
 
-We will skip the middle section of the book which is about programming with the Python language. It is a great language choice for the book and for your data work, but we simply do not have time to cover this topic. We encourage you to consider learning Python, along with R, if you do not already know those two important data science languages. The chapter on relational databases, however, will be covered in our workshops, however, and expanded upon with material from other sources.
+We will skip the middle section of the book which is about programming with the Python language. It is a great language choice for the book and for your data work, but we simply do not have time to cover this topic. We encourage you to consider [learning Python](https://www.youtube.com/watch?v=RrPZza_vZ3w), along with R, if you do not already know those two important data science languages. The chapter on relational databases, however, will be covered in our workshops, however, and expanded upon with material from other sources.
 
 For a more in-depth coverage of database design and SQL, please consider (optional):
 
