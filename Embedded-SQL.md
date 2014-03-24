@@ -40,9 +40,9 @@ See also:
 * [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
 * [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
 
-### Example 2: Using R to create a database from a "data.frame"
+### Example 2: Using R to create a SQL table from a "data.frame"
 
-We will be running this SQL command:
+We will be creating a SQL table from an R data.frame and running this SQL query on it:
 
 ```sql
 SELECT row_names AS State, Murder, Assault, 
