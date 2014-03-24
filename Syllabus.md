@@ -3,7 +3,7 @@
 This is a tentative syllabus for a collaborative, hands-on course
 in data management for academic scientific research projects.
 
-Please see the [rationale](Course-Rationale) page for why we are running this course. You may also wish to view some [participant profiles](Participant-Profiles) to get an idea of who might want to be involved in a course like this.
+Please see the [rationale](Course-Rationale) page for why we are running this course. You may also wish to view some [participant profiles](Participant-Profiles) to get an idea of who might want to be involved in a course like this. Throughout the course, we will develop [case studies](Case-Studies) based on real research projects our participants are currently managing.
 
 We will use a casual, study-group or workshop *Guerrilla Education* approach: 
 No tuition, no tests, no grades, no credits - just fun and learning!
