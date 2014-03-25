@@ -72,7 +72,8 @@ Loading required package: DBI
 [1] "~/file1ea87682fba.sqlite"
 > con <- dbConnect(drv, dbname = sqlfile)
 > data(USArrests)
-> dbWriteTable(con, "arrests", USArrests)[1] TRUE
+> dbWriteTable(con, "arrests", USArrests)
+[1] TRUE
 > system("file ~/file1ea87682fba.sqlite")
 /home/MyUsername/file1ea87682fba.sqlite: SQLite 3.x database
 > system("sqlite3 ~/file1ea87682fba.sqlite .dump | grep -A6 '^CREATE TABLE arrests'")
@@ -130,7 +131,56 @@ See also:
 * [R SQLite](http://cran.r-project.org/web/packages/RSQLite/index.html)
 * [Command Line Shell For SQLite ](https://www.sqlite.org/sqlite.html)
 
-### Example 3: Connecting to PostgreSQL, Creating a Table, and Running a Query
+### Example 3: Connecting to MySQL, Creating a Table, and Running a Query
+
+The R syntax to perform the same operations using MySQL as the database is almost the same as for SQLite. The only difference is there is not need to create the SQLite file and the dbConnect() function needs different parameters. Here we are connecting to a MySQL server on the same host (MyServer) as our R session and our username is MyUser and password is MyPassword. We are assuming that the "MyUser" user and "dataman" database already exist. For example, they may been created with these SQL commands from the `mysql` command-line utility as a user with enhanced privileges.
+
+```sql
+CREATE USER 'MyUser'@'localhost' IDENTIFIED BY 'MyPassword';
+CREATE DATABASE dataman;
+GRANT ALL ON dataman.* TO 'MyUser'@'localhost';
+```
+
+Here are the R commands...
+
+```R
+> install.packages("RMySQL")
+> library("RMySQL")
+Loading required package: DBI
+> drv <- dbDriver("MySQL")
+> con <- dbConnect(drv, host="TheServer", dbname="dataman", user="MyUser", password="MyPassword")
+> data("USArrests")
+> str(USArrests)
+'data.frame':	50 obs. of  4 variables:
+ $ Murder  : num  13.2 10 8.1 8.8 9 7.9 3.3 5.9 15.4 17.4 ...
+ $ Assault : int  236 263 294 190 276 204 110 238 335 211 ...
+ $ UrbanPop: int  58 48 80 50 91 78 77 72 80 60 ...
+ $ Rape    : num  21.2 44.5 31 19.5 40.6 38.7 11.1 15.8 31.9 25.8 ...
+> dbListTables(con)
+character(0)
+> dbWriteTable(con, "arrests", USArrests)
+[1] TRUE
+> dbGetQuery(con, "SELECT COUNT(*) FROM arrests")[1, ]
+[1] 50
+> dbListTables(con)
+[1] "arrests"
+> dbListFields(con, "arrests")
+[1] "row_names" "Murder"    "Assault"   "UrbanPop"  "Rape"     
+> dbGetQuery(con, "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10")
+           State Murder Assault MurderAssaultRatio
+1         Hawaii    5.3      46               11.5
+2       Kentucky    9.7     109                8.9
+3        Georgia   17.4     211                8.2
+4      Tennessee   13.2     188                7.0
+5  West Virginia    5.7      81                7.0
+6        Indiana    7.2     113                6.4
+7          Texas   12.7     201                6.3
+8      Louisiana   15.4     249                6.2
+9    Mississippi   16.1     259                6.2
+10          Ohio    7.3     120                6.1
+```
+
+### Example 4: Connecting to PostgreSQL, Creating a Table, and Running a Query
 
 Here we will create the same table and run the same (or similar) query as in the last example, but using PostgreSQL from the same host the as database server runs on. (See the comment in the code for connecting from another host.)
 
@@ -158,7 +208,7 @@ ERROR:  schema "private" already exists
 MyUsername=> \q
 ```
 
-You will also see, below, how the database connection is a little more complex than with SQLite.
+You will also see, below, how the database connection is a little more complex than with SQLite, but very similar to connections with MySQL databases.
 
 ```
 > data("USArrests")
@@ -168,6 +218,7 @@ You will also see, below, how the database connection is a little more complex t
  $ Assault : int  236 263 294 190 276 204 110 238 335 211 ...
  $ UrbanPop: int  58 48 80 50 91 78 77 72 80 60 ...
  $ Rape    : num  21.2 44.5 31 19.5 40.6 38.7 11.1 15.8 31.9 25.8 ...
+> install.packages("RPostgreSQL")
 > library(RPostgreSQL)
 Loading required package: DBI
 > drv <- dbDriver("PostgreSQL")
@@ -175,6 +226,8 @@ Loading required package: DBI
 
 # Or, if you are connecting from another host...
 # con <- dbConnect(drv,host="TheServer",user="YourUsername", password="YourPassword")
+
+# In either case, we did not specify the database name with dbname="MyDatabase" because we are using the default in this example.
 
 > dbWriteTable(con, c("private","arrests"), USArrests)
 [1] TRUE
