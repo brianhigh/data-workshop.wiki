@@ -143,7 +143,7 @@ GRANT ALL ON dataman.* TO 'MyUser'@'localhost';
 
 Here are the R commands...
 
-```R
+```
 > install.packages("RMySQL")
 > library("RMySQL")
 Loading required package: DBI
@@ -182,7 +182,7 @@ character(0)
 
 ### Example 4: Connecting to PostgreSQL, Creating a Table, and Running a Query
 
-Here we will create the same table and run the same (or similar) query as in the last example, but using PostgreSQL from the same host the as database server runs on. (See the comment in the code for connecting from another host.)
+Here we will create the same table and run the same (or similar) query as in the last example, but using PostgreSQL from the same host the as database server runs on (TheServer). (See the comment in the code for connecting from another host.) Also, we are assuming that our account and default database already exists.
 
 Here is the query, slightly modified to work with PostgreSQL:
 
@@ -227,7 +227,9 @@ Loading required package: DBI
 # Or, if you are connecting from another host...
 # con <- dbConnect(drv,host="TheServer",user="YourUsername", password="YourPassword")
 
-# In either case, we did not specify the database name with dbname="MyDatabase" because we are using the default in this example.
+# In either case, we did not specify the database name with dbname="MyDatabase" because 
+# we are using the default in this example. We will however, choose to specify the `private` 
+# schema in subsequent commands.
 
 > dbWriteTable(con, c("private","arrests"), USArrests)
 [1] TRUE
