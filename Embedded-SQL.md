@@ -133,12 +133,12 @@ See also:
 
 ### Example 3: Connecting to MySQL, Creating a Table, and Running a Query
 
-The R syntax to perform the same operations using MySQL as the database is almost the same as for SQLite. The only difference is there is not need to create the SQLite file and the dbConnect() function needs different parameters. Here we are connecting to a MySQL server on the same host (MyServer) as our R session and our username is MyUser and password is MyPassword. We are assuming that the "MyUser" user and "dataman" database already exist. For example, they may been created with these SQL commands from the `mysql` command-line utility as a user with enhanced privileges.
+The R syntax to perform the same operations using MySQL as the database is almost the same as for SQLite. The only difference is there is not need to create the SQLite file and the dbConnect() function needs different parameters. Here we are connecting to a MySQL server on the same host (MyServer) as our R session and our username is MyUser and password is MyPassword. We are assuming that the "MyUser" user and "MyUser" database already exist. For example, they may been created with these SQL commands from the `mysql` command-line utility as a user with enhanced privileges.
 
 ```sql
 CREATE USER 'MyUser'@'localhost' IDENTIFIED BY 'MyPassword';
-CREATE DATABASE dataman;
-GRANT ALL ON dataman.* TO 'MyUser'@'localhost';
+CREATE DATABASE MyUser;
+GRANT ALL ON MyUser.* TO 'MyUser'@'localhost';
 ```
 
 Here are the R commands...
@@ -148,7 +148,7 @@ Here are the R commands...
 > library("RMySQL")
 Loading required package: DBI
 > drv <- dbDriver("MySQL")
-> con <- dbConnect(drv, host="TheServer", dbname="dataman", user="MyUser", password="MyPassword")
+> con <- dbConnect(drv, host="TheServer", dbname="MyUser", user="MyUser", password="MyPassword")
 > data("USArrests")
 > str(USArrests)
 'data.frame':	50 obs. of  4 variables:
