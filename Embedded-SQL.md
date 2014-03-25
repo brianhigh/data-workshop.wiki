@@ -180,6 +180,10 @@ character(0)
 10          Ohio    7.3     120                6.1
 ```
 
+See also:
+
+* [RMySQL](http://cran.r-project.org/web/packages/RMySQL/index.html)
+
 ### Example 4: Connecting to PostgreSQL, Creating a Table, and Running a Query
 
 Here we will create the same table and run the same (or similar) query as in the last example, but using PostgreSQL from the same host the as database server runs on (TheServer). (See the comment in the code for connecting from another host.) Also, we are assuming that our account and default database already exists.
