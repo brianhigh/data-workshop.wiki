@@ -11,6 +11,7 @@
 * [Gliffy](http://www.gliffy.com/)
 * [ERD Tutorial](https://creately.com/blog/diagrams/er-diagrams-tutorial/)
 * [Databases and SQL](https://www.youtube.com/watch?v=SVV7HjKmFY4)
+* [MySQL Workbench EER Diagram](https://dev.mysql.com/doc/workbench/en/wb-creating-eer-diagram.html)
 * [ERD Training](https://www.youtube.com/watch?v=-fQ-bRllhXc)
 * [UML Data Modeling](https://www.youtube.com/watch?v=OOpiaIcyz30)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
