@@ -12,6 +12,7 @@
 * [ERD Tutorial](https://creately.com/blog/diagrams/er-diagrams-tutorial/)
 * [Databases and SQL](https://www.youtube.com/watch?v=SVV7HjKmFY4)
 * [ERD Training](https://www.youtube.com/watch?v=-fQ-bRllhXc)
+* [UML Data Modeling](https://www.youtube.com/watch?v=OOpiaIcyz30)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
 * [Sqlite Installation](http://www.tutorialspoint.com/sqlite/sqlite_installation.htm)
 * [Firefox History Sqlite DB](http://www.alekz.net/archives/740)
