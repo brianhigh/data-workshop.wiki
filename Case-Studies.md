@@ -2,7 +2,7 @@ The following case studies are real examples of data management scenarios faced 
 
 ## Case Study 1 (SDLC)
 
-![SDLC](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/240px-SDLC-Maintenance-Highlighted.png)
+![SDLC](http://www.personable.com/ClientData/image/pages/sdlc.gif)
 
 ### System Investigation
 #### Problem Description
