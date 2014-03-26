@@ -1,8 +1,8 @@
 1. Connecting to databases with ODBC using a "DSN" (from Windows)
 2. Data views, forms, "business logic", and reports
 3. Database queries with Structured Query Language (SQL)
-4. Example: Creating views, entering/importing data and running queries
-5. HoE: Connect to a database, create views, enter data, and run queries
+4. Example: Connecting to databases, entering/importing data and running simple queries
+5. HoE: Try the example tasks for yourself
 6. Discussion
 7. Action Items (readings, videos and tasks)
 8. See also:
