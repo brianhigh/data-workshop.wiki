@@ -4,9 +4,6 @@
 4. HoE: Try embedded SQL with R, Stata, SAS, SPSS, Python, etc.
 5. Discussion
 6. Action Items (readings, videos and tasks)
-7. See also:
-
-* [RMySQL](http://cran.r-project.org/web/packages/RMySQL/)
 
 ***
 
