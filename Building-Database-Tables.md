@@ -11,6 +11,8 @@
 * [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 * [MySQL WB: Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
 * [MySQL WB: Connections and Queries Video](https://www.youtube.com/watch?v=ez6FnOo3Dz0)
+* [MySQL WB: sqlinfo.net Course Prerequisite Video](https://www.youtube.com/watch?v=owSSIlx1yVg)
+* [MySQL WB: sqlinfo.net Course Home Page](http://www.sqlinfo.net/mysql/courses/DML-Querying_Data/Course-MySQL_DML-Querying_Data.php)
 * [Install PgSQL Video](https://www.youtube.com/watch?v=-f9lke78g2U)
 * [pgAdmin Video](https://www.youtube.com/watch?v=1wvDVBjNDys)
 * [SQL Integrity Constraints](http://beginner-sql-tutorial.com/sql-integrity-constraints.htm)
