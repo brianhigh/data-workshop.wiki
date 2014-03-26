@@ -2,6 +2,8 @@ The following case studies are real examples of data management scenarios faced 
 
 ## Case Study 1 (SDLC)
 
+![SDLC](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/SDLC-Maintenance-Highlighted.png/240px-SDLC-Maintenance-Highlighted.png)
+
 ### System Investigation
 #### Problem Description
 #### Requirements Analysis
@@ -17,6 +19,8 @@ The following case studies are real examples of data management scenarios faced 
 
 
 ## Case Study 2 (RAD)
+
+![RAD](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/RADModel.JPG/320px-RADModel.JPG)
 
 ### Requirements Planning
 
