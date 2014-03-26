@@ -1,6 +1,6 @@
 1. Defining data types and constraints
 2. Creating a Schema given an ERD
-3. Database design tools (Examples: MySQL Workbench, pgAdmin)
+3. Database design tools (Examples: MySQL Workbench, pgAdmin III)
 4. Example: Create some tables (and relations) from ERD
 5. HoE: Creating more tables from ERD
 6. Discussion
@@ -9,7 +9,8 @@
 
 * [Create New Table (in MySQL Workbench)](https://dev.mysql.com/doc/workbench/en/wb-create-new-table.html)
 * [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
-* [MySQL WB Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
+* [MySQL WB: Intro Video](http://www.youtube.com/watch?v=X_umYKqKaF0)
+* [MySQL WB: Connections and Queries Video](https://www.youtube.com/watch?v=ez6FnOo3Dz0)
 * [Install PgSQL Video](https://www.youtube.com/watch?v=-f9lke78g2U)
 * [pgAdmin Video](https://www.youtube.com/watch?v=1wvDVBjNDys)
 * [SQL Integrity Constraints](http://beginner-sql-tutorial.com/sql-integrity-constraints.htm)
