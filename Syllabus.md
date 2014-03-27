@@ -61,6 +61,10 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 We should also recognize that the UW offers access to [some eBook collections](http://guides.lib.washington.edu/ebooks) with material on data management topics. However, the selection is comparatively limited.
 
+### Preparing Your Computer
+
+The textbook recommends some software in Chapter 1 and Appendix 1. We encourage you to install the editors and command-line utilities mentioned in those sections. In addition, those who will be using a Linux server through an X2Go connection should install [X2Go-Client](http://wiki.x2go.org/doku.php/download:start). Since we have loaded all of the software you might need for the course on our departmental bioinformatics server, those who have departmental accounts can do all of their coursework on this server through an X2Go connection or simply an SSH (Terminal) connection. While OSX (and Linux) comes with a suitable SSH client, Windows users may wish to install [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). The textbook describes the procedure for creating a virtual machine running Linux (with VirtualBox) for those who do not already have access to a Linux environment. 
+
 ## Learning Objectives
 
 Participants in this course should expect to learn:
