@@ -45,6 +45,7 @@ Some web applications where you can analyse your own data and those of others wi
 * [Google Fusion Tables](https://www.google.com/fusiontables) - [examples](https://sites.google.com/site/fusiontablestalks/stories)
 * [YQL Data Tables](http://www.datatables.org/) - [intro screencast](http://developer.yahoo.com/yos/screencasts/yql_screencast.html)
 
+*Think twice* about storing sensitive data in the cloud. If in doubt (and you *should* be), store your sensitive data in a secured environment, managed by your own organization, according to your specific security requirements, and those required by the funding agency, your research institution, and any applicable laws. 
 
 ### Databases versus Spreadsheets
 
