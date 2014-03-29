@@ -20,6 +20,12 @@
 * Explore: [ODK](http://opendatakit.org/)
 * Watch (one or two): [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0)
 
+Quotes:
+
+> It is estimated that 40% of the defects that make it into the testing phase of enterprise software have their root cause in errors in the original requirements documents.
+
+From: [Obamacare's Website Is Crashing Because Backend Was Doomed In The Requirements Stage (Forbes)](http://www.forbes.com/sites/anthonykosner/2013/10/21/obamacares-website-is-crashing-because-backend-was-doomed-in-the-requirements-stage/)
+
 See also: 
 
 * [Google and Facebook Team Up to Modernize Old-School Databases](http://www.wired.com/wiredenterprise/2014/03/webscalesql/)
