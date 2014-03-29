@@ -1,3 +1,22 @@
+## Course Introduction
+
+### Personal Introductions
+
+Introduce yourself and share your:
+
+* Degree program
+* Research topic (in general)
+* Your particular research project
+* The types of data or data systems you will be using
+* What you hope to get out of this course
+
+### Course Structure
+
+* Meeting once a week for ten weeks
+* Casual "guided" study-group approach
+* Presentations, demos, hands-on exercises, discussions and "homework"
+* Materials: A textbook, eBooks, websites, and online videos
+
 ## Presentation
 
 ### Types of data systems
