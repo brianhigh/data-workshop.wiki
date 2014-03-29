@@ -1,8 +1,8 @@
 ## Course Introduction
 
-### Personal Introductions
+### Participant Introductions
 
-Introduce yourself and share your:
+Please introduce yourself and share your:
 
 * Degree program
 * Research topic (in general)
