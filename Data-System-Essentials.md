@@ -13,7 +13,8 @@
 * Action: Find out through Internet research what database system (product, type, programming language, etc.) underlies your top-5 favorite or most-visited websites. Look up those systems in Wikipedia. Be ready to share this information in the next class session in a one-minute verbal presentation.
 * Action: Find out the actual limits on MS Excel (max. file size, number of rows, etc.) that would make it unusable as a database if those limits were exceeded.
 * Action: Use your wiki in Redmine to document the list of the data sources you will be working with in your project. Note the file names and locations, file types/applications, organizations/persons/processes they came from, and what you will use them for (i.e. what you will do to/with them).
-* Read: Chapters 1-3 and Appendix 1 (for Windows and Linux users only) in the PCfB textbook. Work through the examples on your own computer (or Plasmid).
+* Read:  In the PCfB textbook: "Before You Begin", pp. 1-6; Chapters 1-3, pp. 9-43; and Appendix 1, pp. 451-453 (for Windows and Linux users only). Work through the examples on your own computer (or Plasmid).
+* Download: [Examples from the textbook](http://practicalcomputing.org/files/pcfb_examples.zip) and extract the example files from the "pcfb_examples.zip" zip file to the folder "pcfb". Put that folder in whichever environment you will be working, for now, this will probably be your "Documents" folder on your own computer or in your "home directory" on Plasmid. We will discuss how to transfer files to and from Plasmid in class.
 * Skim: [Data Management (Wikipedia)](http://en.wikipedia.org/wiki/Data_management)
 * Skim: [Data System (Wikipedia)](http://en.wikipedia.org/wiki/Data_system)
 * Explore: [ODK](http://opendatakit.org/)
