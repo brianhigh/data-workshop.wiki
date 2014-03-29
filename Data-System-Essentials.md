@@ -2,9 +2,9 @@
 
 ### Types of data systems
 
-#### Different types
-#### Pluses and minuses
-#### Examples
+* Different types
+* Pluses and minuses
+* Examples
 
 ### Sidebar: Data-driven Websites
 
@@ -23,9 +23,16 @@ Some interactive "cloud" DBs where you can analyze and visualize data online:
 * [Google Fusion Tables](https://www.google.com/fusiontables)
 * [YQL Data Tables](http://www.datatables.org/)
 
-### Databases (manageable, scalable) versus spreadsheets (convenient)
+### Databases versus Spreadsheets
 
-### Sidebar: File types, line-endings, human/computer readable formats, and text editors
+* Databases: manageable, organized, scalable, accessible
+* Spreadsheets: convenient, visual, flexible, portable
+
+### Sidebar: File types and formats
+
+* Line-endings (Windows: CRLF, Mac-OSX/Unix/Linux: LF)
+* Human-readable and computer-readable formats
+* Text editors versus word processors
 
 ## Hands-on Exercise
 
@@ -33,7 +40,7 @@ Some interactive "cloud" DBs where you can analyze and visualize data online:
 
 Make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. Some examples: "Technician records results." "Patient provides medical history." A sample diagram will be provided on the project screen.
 
-## Discussion: We will project your drawings on the screen and discuss them.
+### Discussion: We will project your drawings on the screen and discuss them.
 
 ## Action Items (readings, videos and tasks)
 
