@@ -10,6 +10,8 @@
 7. Discussion
 8. Action Items (readings, videos and tasks)
 
+* Action: Find out through Internet research what database system (product, type, programming language, etc.) underlies your top-5 favorite or most-visited websites. Look up those systems in Wikipedia. Be ready to share this information in the next class session in a one-minute verbal presentation.
+* Action: Find out the actual limits on MS Excel (max. file size, number of rows, etc.) that would make it unusable as a database if those limits were exceeded.
 * Read: Chapters 1-3 and Appendix 1 (for Windows and Linux users only) in the PCfB textbook
 * Skim: [Data Management (Wikipedia)](http://en.wikipedia.org/wiki/Data_management)
 * Skim: [Data System (Wikipedia)](http://en.wikipedia.org/wiki/Data_system)
