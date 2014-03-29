@@ -61,7 +61,14 @@ Some web applications where you can analyse your own data and those of others wi
 
 [Use Case Diagrams (Wikipedia)](http://en.wikipedia.org/wiki/Use_Case_Diagram) - focus on the "what" and not the "how"
 
-Make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. Some examples: "Technician records results." "Patient provides medical history." A sample diagram will be provided on the project screen.
+Make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. 
+
+Some examples: 
+
+* "Technician records results."
+* "Patient provides medical history."
+
+A [sample diagram](http://en.wikipedia.org/wiki/Use_Case_Diagram) will be provided on the projection screen.
 
 ### Discussion: We will project your drawings on the screen and discuss them.
 
