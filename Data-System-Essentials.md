@@ -43,7 +43,7 @@ Some web applications where you can analyse your own data and those of others wi
 
 * [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare) - [slide presentation](http://www.slideshare.net/billhoweuw/research-data-managementi22012)
 * [Google Fusion Tables](https://www.google.com/fusiontables) - [examples](https://sites.google.com/site/fusiontablestalks/stories)
-* [YQL Data Tables](http://www.datatables.org/) - [video presentation](https://www.youtube.com/watch?v=KareyTLxoXc)
+* [YQL Data Tables](http://www.datatables.org/) - [intro screencast](http://developer.yahoo.com/yos/screencasts/yql_screencast.html)
 
 
 ### Databases versus Spreadsheets
