@@ -12,7 +12,6 @@
 * [ERD Tutorial](https://creately.com/blog/diagrams/er-diagrams-tutorial/)
 * [Databases and SQL Video](https://www.youtube.com/watch?v=SVV7HjKmFY4)
 * [MySQL Workbench EER Diagram](https://dev.mysql.com/doc/workbench/en/wb-creating-eer-diagram.html)
-* [Business Data Modeling: Getting Informational Requirements ... Video](https://www.youtube.com/watch?v=0ZAP2y5PFNc)
 * [ERD Training Video](https://www.youtube.com/watch?v=-fQ-bRllhXc)
 * [UML Data Modeling Video](https://www.youtube.com/watch?v=OOpiaIcyz30)
 * [DB Designer](http://www.fabforce.net/dbdesigner4/index.php)
