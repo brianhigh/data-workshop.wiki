@@ -12,6 +12,8 @@
 
 * Read: Chapters 1-3 in the PCfB textbook
 * Skim: [Data Management (Wikipedia)](http://en.wikipedia.org/wiki/Data_management)
+* Explore: [ODK](http://opendatakit.org/)
+* Watch (one or two): [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0)
 
 See also: 
 
