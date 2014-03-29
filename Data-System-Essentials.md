@@ -57,13 +57,13 @@ Some web applications where you can analyse your own data and those of others wi
 * Human-readable and computer-readable formats
 * Text editors versus word processors
 
-## Hands-on Exercise
+## Hands-on Group Exercise
 
 [Use Case Diagrams (Wikipedia)](http://en.wikipedia.org/wiki/Use_Case_Diagram) - focus on the "what" and not the "how"
 
-Make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. 
+Working as a group, make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. 
 
-Some examples that might appear in a (somewhat contrived) use case diagram for a research project: 
+Some examples that might appear in a (rather contrived) use case diagram for a research project: 
 
 * Researcher proposes experimental design.
 * Principal investigator approves experimental design.
