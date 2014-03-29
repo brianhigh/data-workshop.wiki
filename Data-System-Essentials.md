@@ -6,8 +6,8 @@
 [Google Fusion Tables](https://www.google.com/fusiontables), 
 [YQL Data Tables](http://www.datatables.org/)
 5. Sidebar: File types, line-endings, human/computer readable formats, and text editors
-6. HoE: 
-7. Discussion
+6. HoE: Make a list of the ways that you and others ("actors") will need to interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. An example will be provided on the project screen.
+7. Discussion: We will project your drawings on the screen and discuss them.
 8. Action Items (readings, videos and tasks)
 
 * Task: Find out through Internet research what database system (product name, database type, etc.) underlies your favorite or most-visited website. Examples might be a webmail, search, social, video/movie/music/store, blog, forum, or news website. (Since there are links to information about this on Facebook below, pick another site if that was your favorite.) If the site is popular, you will likely find a blog, news article or conference presentation mentioning the technology that the site uses, including it's back-end database system. Look up the database system product name in Wikipedia. Try to determine why that product was chosen over the other alternatives. Be ready to share this information in the next class session in a one-minute verbal presentation.
