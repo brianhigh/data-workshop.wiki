@@ -12,6 +12,8 @@
 
 * Read: Chapters 1-3 and Appendix 1 (for Windows and Linux users only) in the PCfB textbook
 * Skim: [Data Management (Wikipedia)](http://en.wikipedia.org/wiki/Data_management)
+* Skim: [Data System (Wikipedia)](http://en.wikipedia.org/wiki/Data_system)
+* Skim: [Data model (Wikipedia)](http://en.wikipedia.org/wiki/Data_model)
 * Explore: [ODK](http://opendatakit.org/)
 * Watch (one or two): [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0)
 
