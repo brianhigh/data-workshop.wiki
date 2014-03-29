@@ -42,7 +42,7 @@ Some interactive "cloud" DBs where you can analyze and visualize data online...
 Some web applications where you can analyse your own data and those of others with sophisticated query languages and programming support:
 
 * [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare)
-* [Google Fusion Tables](https://www.google.com/fusiontables)
+* [Google Fusion Tables](https://www.google.com/fusiontables) - [examples](https://sites.google.com/site/fusiontablestalks/stories)
 * [YQL Data Tables](http://www.datatables.org/)
 
 
