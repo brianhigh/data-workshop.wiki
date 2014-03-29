@@ -49,8 +49,21 @@ Some web applications where you can analyse your own data and those of others wi
 
 ### Databases versus Spreadsheets
 
-* Databases: manageable, organized, scalable, accessible
-* Spreadsheets: convenient, visual, flexible, portable
+#### Databases
+
+* Manageable
+* Organized
+* Standardized
+* Scalable
+* Accessible
+
+#### Spreadsheets
+
+* Convenient
+* Interactive
+* Visual
+* Flexible
+* Portable
 
 ### Sidebar: File types and formats
 
