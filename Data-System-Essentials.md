@@ -1,12 +1,12 @@
 1. Types of data systems: different types, pluses and minuses, examples
 2. Sidebar: Most interactive websites are "database-driven" ([Google](http://research.google.com/archive/bigtable.html), [Facebook](http://www.techthebest.com/2011/11/29/technology-used-in-facebook/), [Twitter](http://www.computerweekly.com/news/1280093980/Twitter-gets-new-back-end-search-architecture), etc.)
 3. Databases (manageable, scalable) versus spreadsheets (convenient)
-4. Sidebar: File types, line-endings, human/computer readable formats, and text editors
-5. Data System Requirements: Capacity Planning, Modes of Access, Security
-6. HoE: Cloud DBs: [eScience](https://escience.washington.edu/) 
+4. Cloud DBs: [eScience](https://escience.washington.edu/) 
 [SQLShare](http://escience.washington.edu/sqlshare), 
 [Google Fusion Tables](https://www.google.com/fusiontables), 
 [YQL Data Tables](http://www.datatables.org/)
+5. Sidebar: File types, line-endings, human/computer readable formats, and text editors
+6. HoE: 
 7. Discussion
 8. Action Items (readings, videos and tasks)
 
@@ -19,6 +19,7 @@
 * Skim: [Data System (Wikipedia)](http://en.wikipedia.org/wiki/Data_system)
 * Explore: [ODK](http://opendatakit.org/)
 * Watch (one or two): [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0)
+* Watch (one or two): [Google Fusion Tables Example Videos](https://www.youtube.com/results?search_query=%22fusion+tables%22+example&sm=3)
 
 Quotes:
 
@@ -34,6 +35,8 @@ See also:
 * [What database does Facebook use?](http://www.prodromus.com/2011/01/27/what-database-does-facebook-use)
 * [NYT: Healthcare.gov Project Chaos Due Partly To Unorthodox Database Choice (Slashdot)](http://developers.slashdot.org/story/13/11/24/1437203/nyt-healthcaregov-project-chaos-due-partly-to-unorthodox-database-choice)
 * [DailyViz Fusion Tables Examples](http://thedailyviz.com/tag/google-fusion-tables/)
+* [Google Fusion Table map visualization tutorial Video](https://www.youtube.com/watch?v=ok7gz4nAnFE)
+* [Google Fusion Tables Tutorial With Circle of Blue Video](https://www.youtube.com/watch?v=p0xnk9zFQpY)
 * [Topics in Data Management](http://en.wikipedia.org/wiki/Data_management#Topics_in_Data_Management)
 * [*That* information, *These* data?](http://en.wikipedia.org/wiki/Data#Usage_in_English)
 * [Is "Data" Singular or Plural?](http://www.quickanddirtytips.com/education/grammar/is-data-singular-or-plural?page=all)
