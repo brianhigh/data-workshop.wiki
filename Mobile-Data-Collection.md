@@ -5,7 +5,7 @@
 5. Discussion
 6. Action Items (readings, videos and tasks)
 
-* Task: Make an ODK form and get it to work. Be ready to share it for next session.
+* Task: Make an ODK form for your research project. Be ready to share it for next session.
 * Read: [The Basics of Good Database Design](http://goo.gl/w2e9D)
 * Skim: [Data model (Wikipedia)](http://en.wikipedia.org/wiki/Data_model)
 * Watch: [Business Data Modeling: Getting Informational Requirements ... Video](https://www.youtube.com/watch?v=0ZAP2y5PFNc)
