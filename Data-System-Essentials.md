@@ -18,8 +18,7 @@ Most interactive websites are "database-driven":
 
 Some interactive "cloud" DBs where you can analyze and visualize data online:
 
-* [eScience](https://escience.washington.edu/) 
-* [SQLShare](http://escience.washington.edu/sqlshare)
+* [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare)
 * [Google Fusion Tables](https://www.google.com/fusiontables)
 * [YQL Data Tables](http://www.datatables.org/)
 
