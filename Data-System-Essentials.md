@@ -63,12 +63,20 @@ Some web applications where you can analyse your own data and those of others wi
 
 Make a list of the ways that you and others ("actors") will interact ("actions") with your data system. Draw a simple use case diagram with stick figures (actors) and circles (actions). All of the circles should be enclosed in a "system boundary" box, with the stick figures outside of the box. Lines should connect the actors to their actions. Label the lines with the information communication associated with them. 
 
-Some examples: 
+Some examples that might appear on a use case diagram: 
 
-* "Technician records results."
-* "Patient provides medical history."
+* Researcher creates survey.
+* Subject takes survey.
+* Subject provides survey results.
+* Researcher de-identifies survey results.
+* Statistician queries de-intentified survey results.
+* Statistician produces statistical results.
+* Researcher analyses statistical results.
+* Researcher produces manuscript.
+* Principal investigator reviews manuscript.
+* Journal publishes manuscript.
 
-A [sample diagram](http://en.wikipedia.org/wiki/Use_Case_Diagram) will be provided on the projection screen.
+A [sample diagram](http://en.wikipedia.org/wiki/Use_Case_Diagram) will be shown on the projection screen.
 
 ### Discussion: We will project your drawings on the screen and discuss them.
 
