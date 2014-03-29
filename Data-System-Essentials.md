@@ -35,11 +35,16 @@ Most interactive websites are "database-driven":
 
 ### Cloud Databases
 
-Some interactive "cloud" DBs where you can analyze and visualize data online:
+Some interactive "cloud" DBs where you can analyze and visualize data online...
+
+* A quick little demo: [Windows XP End-of-Support Countdown Clock](http://www.microsoft.com/en-us/windows/enterprise/end-of-support.aspx) -> [Windows XP Market Share on Desktop Graph](http://www.netmarketshare.com/report.aspx?qprid=11&qpaf=&qpcustom=Windows+XP&qpcustomb=0&qpct=5&qpsp=158&qpnp=25&qptimeframe=M)
+
+Some web applications where you can analyse your own data and those of others with sophisticated query languages and programming support:
 
 * [eScience](https://escience.washington.edu/) [SQLShare](http://escience.washington.edu/sqlshare)
 * [Google Fusion Tables](https://www.google.com/fusiontables)
 * [YQL Data Tables](http://www.datatables.org/)
+
 
 ### Databases versus Spreadsheets
 
