@@ -11,7 +11,7 @@
 8. Action Items (readings, videos and tasks)
 
 * Read: Chapters 1-3 in the PCfB textbook
-* Skim: [Data Management](http://en.wikipedia.org/wiki/Data_management
+* Skim: [Data Management (Wikipedia)](http://en.wikipedia.org/wiki/Data_management)
 
 9. See also: 
 
