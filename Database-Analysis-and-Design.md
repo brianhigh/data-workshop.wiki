@@ -1,14 +1,20 @@
 1. Database Analysis: Investigating what you have
 2. Database Design: Inventing what you need
-3. Case Study: A real example from a research project
-4. Data Flow Diagrams (DFDs)
-5. HoE: Create a DFD: using [Creately](https://creately.com/), 
+3. Data System Requirements, Use Cases, and User Stories
+4. Case Study: A real example from a research project
+5. Data Flow Diagrams (DFDs)
+6. HoE: Create a DFD: using [Creately](https://creately.com/), 
 [Gliffy](http://www.gliffy.com/), 
 [Visio](http://office.microsoft.com/en-us/visio-help/create-a-data-flow-diagram-HP001208338.aspx), 
 or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
-6. Discussion
-7. Action Items (readings, videos and tasks)
-8. See also: 
+7. Discussion
+8. Action Items (readings, videos and tasks)
+
+* Skim: [Requirements analysis (Wikipedia)](http://en.wikipedia.org/wiki/Requirements_analysis)
+* Skim: [Use Case (Wikipedia)](http://en.wikipedia.org/wiki/Use_case)
+* Skim: [User story (Wikipedia)](http://en.wikipedia.org/wiki/User_stories)
+
+See also: 
 
 * [The Basics of Good Database Design](http://goo.gl/w2e9D)
 * [DFD over Flowcharts PDF](http://ratandon.mysite.syr.edu/cis453/notes/DFD_over_Flowcharts.pdf)
