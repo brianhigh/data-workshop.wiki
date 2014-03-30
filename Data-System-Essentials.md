@@ -125,6 +125,7 @@ Download [Examples from the textbook](http://practicalcomputing.org/files/pcfb_e
 
 ### Watch
 
+* Watch: [Database programming tutorial: What are databases? Video](https://www.youtube.com/watch?v=Ls_LzOZ7x0c)
 * Watch (one or two): [ODK Videos](https://www.youtube.com/user/odkteam/videos?shelf_id=1&sort=dd&view=0)
 * Watch (one or two): [Google Fusion Tables Example Videos](https://www.youtube.com/results?search_query=%22fusion+tables%22+example&sm=3)
 
