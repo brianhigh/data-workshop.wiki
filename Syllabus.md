@@ -86,7 +86,7 @@ Participants in this course should expect to learn:
 
 Exact topics, exercises, dates and times TBD.
 
-* Session 1: [Data System Essentials](Data-System-Essentials)
+* Session 1: [Data System Essentials](https://github.com/brianhigh/data-workshop/blob/master/Data_System_Essentials.md)
 * Session 2: [Mobile Data Collection](Mobile-Data-Collection)
 * Session 3: [Database Analysis and Design](Database-Analysis-and-Design)
 * Session 4: [Introduction to Relational Databases](Introduction-to-Relational-Databases)
