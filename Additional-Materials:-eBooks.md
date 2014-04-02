@@ -10,6 +10,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
 * [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
 * [UML Requirements Modeling For Business Analysts](http://seattle.bibliocommons.com/item/show/2861156030_uml_requirements_modeling_for_business_analysts)
+* [Visual Models For Software Requirements](http://seattle.bibliocommons.com/item/show/2847668030_visual_models_for_software_requirements)
 * [Practical Data Analysis](http://seattle.bibliocommons.com/item/show/2977399030_practical_data_analysis)
 * [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
 * [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
