@@ -13,9 +13,9 @@ a quick summary discussion. Before parting, we will agree on action
 items (i.e., "homework") to prepare for the next meeting.
 
 ```
- 5 min. - Review of last meeting and "homework"
+10 min. - Review of last meeting and "homework"
 15 min. - Presentation of new material (see outline below)
-20 min. - HoE: A guided "hands-on exercise" (laptop or pen/paper)
+15 min. - A guided "hands-on exercise" (laptop or pen/paper)
 10 min. - Discussion: share exercise results and choose action items
 -------
 50 min.
