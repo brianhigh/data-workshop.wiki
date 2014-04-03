@@ -6,6 +6,14 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 Some of the eBooks we will be using (a page here, a section there) are:
 
+=== Data Modeling
+
+* [The Nimble Elephant](http://seattle.bibliocommons.com/item/show/2843019030_the_nimble_elephant)
+* [UML Database Modeling Workbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/uml/9781935504511)
+* [UML Requirements Modeling For Business Analysts](http://seattle.bibliocommons.com/item/show/2861156030_uml_requirements_modeling_for_business_analysts) Chapter 5: Use Case Models
+* [Visual Models For Software Requirements](http://seattle.bibliocommons.com/item/show/2847668030_visual_models_for_software_requirements) Chapter 10: Use Case
+
+=== Other
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
 * [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
 * [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
