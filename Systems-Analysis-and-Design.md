@@ -1,20 +1,18 @@
-1. Database Analysis: Investigating what you have
-2. Database Design: Inventing what you need
-3. Case Study: An example research project
-4. Example System Overview
-5. Example Goals List
-6. Example Structured Narrative
-7. Example Use Case Diagram
-8. Example Swim Lane Diagram
-9. Example Flow Chart
-10. Example Data Flow Diagram
-11. Requirements Documents and Feasibility Studies
-12. Create a DFD, Flow Chart, or Swim Lane Diagram: using [Creately](https://creately.com/), 
+1. Case Study: An example research project
+2. Example System Overview
+3. Example Goals List
+4. Example Structured Narrative
+5. Example Use Case Diagram
+6. Example Swim Lane Diagram
+7. Example Flow Chart
+8. Example Data Flow Diagram
+9. Requirements Documents and Feasibility Studies
+10. Create a DFD, Flow Chart, or Swim Lane Diagram: using [Creately](https://creately.com/), 
 [Gliffy](http://www.gliffy.com/), 
 [Visio](http://office.microsoft.com/en-us/visio-help/create-a-data-flow-diagram-HP001208338.aspx), 
 or [Dia](http://www.linuxjournal.com/content/dia-diagram-creation-tool-0)
-13. Discussion
-14. Action Items (readings, videos and tasks)
+11. Discussion
+12. Action Items (readings, videos and tasks)
 
 * Skim: [Requirements analysis (Wikipedia)](http://en.wikipedia.org/wiki/Requirements_analysis)
 * Skim: [Use Case (Wikipedia)](http://en.wikipedia.org/wiki/Use_case)
