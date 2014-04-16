@@ -6,7 +6,7 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 Some of the eBooks we will be using (a page here, a section there) are:
 
-### General Information Systems
+### Information Systems
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
 
