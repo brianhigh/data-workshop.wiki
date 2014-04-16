@@ -46,7 +46,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Python Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993846030_python_data_visualization_cookbook)
 * [MATLAB Graphics and Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2897505030_matlab_graphics_and_data_visualization_cookbook)
 * [Tableau 8](http://seattle.bibliocommons.com/item/show/2993966030_tableau_8)
-* [Tableau Data Visualization Cookbook]http://seattle.bibliocommons.com/item/show/2993967030_tableau_data_visualization_cookbook)
+* [Tableau Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993967030_tableau_data_visualization_cookbook)
 
 ### Git and Redmine
 
