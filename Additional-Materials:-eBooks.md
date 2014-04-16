@@ -9,10 +9,10 @@ Some of the eBooks we will be using (a page here, a section there) are:
 ### Information Systems
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
+* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
 
 ### Process and Data Modeling
 
-* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
 * [Visual Models For Software Requirements](http://seattle.bibliocommons.com/item/show/2847668030_visual_models_for_software_requirements)
 * [The Nimble Elephant](http://seattle.bibliocommons.com/item/show/2843019030_the_nimble_elephant)
 * [UML Database Modeling Workbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/uml/9781935504511)
