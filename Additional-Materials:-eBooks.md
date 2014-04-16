@@ -26,24 +26,27 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 * [Bad Data Handbook](http://seattle.bibliocommons.com/item/show/2896620030_bad_data_handbook)
 
-### Data Visualization
-
-[Data Points](http://seattle.bibliocommons.com/item/show/2937147030_data_points)
-[Cool Infographics](http://seattle.bibliocommons.com/item/show/2967247030_cool_infographics)
-[Pro Data Visualization Using R and JavaScript](http://seattle.bibliocommons.com/item/show/2943148030_pro_data_visualization_using_r_and_javascript)
-[R Graphics Cookbook](http://seattle.bibliocommons.com/item/show/2897864030_r_graphics_cookbook)
-[Python Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993846030_python_data_visualization_cookbook)
-[MATLAB Graphics and Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2897505030_matlab_graphics_and_data_visualization_cookbook)
-[Tableau 8](http://seattle.bibliocommons.com/item/show/2993966030_tableau_8)
-[Tableau Data Visualization Cookbook]http://seattle.bibliocommons.com/item/show/2993967030_tableau_data_visualization_cookbook)
-
 ### SQL
 
 * [Sams Teach Yourself SQL In 10 Minutes, Fourth Edition](http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition)
 * [Downloads for SAMS SQL book](http://forta.com/books/0672336073/)
 * [SQL For Dummies, 8th Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/sql/9781118657119)
+
+### SQL Database Products
+
 * [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
 * [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
+
+### Data Visualization
+
+* [Data Points](http://seattle.bibliocommons.com/item/show/2937147030_data_points)
+* [Cool Infographics](http://seattle.bibliocommons.com/item/show/2967247030_cool_infographics)
+* [Pro Data Visualization Using R and JavaScript](http://seattle.bibliocommons.com/item/show/2943148030_pro_data_visualization_using_r_and_javascript)
+* [R Graphics Cookbook](http://seattle.bibliocommons.com/item/show/2897864030_r_graphics_cookbook)
+* [Python Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993846030_python_data_visualization_cookbook)
+* [MATLAB Graphics and Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2897505030_matlab_graphics_and_data_visualization_cookbook)
+* [Tableau 8](http://seattle.bibliocommons.com/item/show/2993966030_tableau_8)
+* [Tableau Data Visualization Cookbook]http://seattle.bibliocommons.com/item/show/2993967030_tableau_data_visualization_cookbook)
 
 ### Git and Redmine
 
