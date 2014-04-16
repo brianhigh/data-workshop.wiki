@@ -6,33 +6,56 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 Some of the eBooks we will be using (a page here, a section there) are:
 
-### Data Modeling
+### General Information Systems
 
+* [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
+
+### Process and Data Modeling
+
+* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
+* [Visual Models For Software Requirements](http://seattle.bibliocommons.com/item/show/2847668030_visual_models_for_software_requirements)
 * [The Nimble Elephant](http://seattle.bibliocommons.com/item/show/2843019030_the_nimble_elephant)
 * [UML Database Modeling Workbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/uml/9781935504511)
 * [UML Requirements Modeling For Business Analysts](http://seattle.bibliocommons.com/item/show/2861156030_uml_requirements_modeling_for_business_analysts)
-* [Visual Models For Software Requirements](http://seattle.bibliocommons.com/item/show/2847668030_visual_models_for_software_requirements)
-* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
 
-### Other
+### Data Analysis and Manipulation
 
-* [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
-* [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
 * [Practical Data Analysis](http://seattle.bibliocommons.com/item/show/2977399030_practical_data_analysis)
-* [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
-* [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
-* [Sams Teach Yourself SQL In 10 Minutes, Fourth Edition](http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition)
-* [Downloads for SAMS SQL book](http://forta.com/books/0672336073/)
-* [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 * [Python For Data Analysis](http://seattle.bibliocommons.com/item/show/2897854030_python_for_data_analysis)
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
-* [Learning R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781449357160)
+* [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 * [Bad Data Handbook](http://seattle.bibliocommons.com/item/show/2896620030_bad_data_handbook)
+
+### SQL
+
+* [Sams Teach Yourself SQL In 10 Minutes, Fourth Edition](http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition)
+* [Downloads for SAMS SQL book](http://forta.com/books/0672336073/)
 * [SQL For Dummies, 8th Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/sql/9781118657119)
+* [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
+* [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
+
+### Git and Redmine
+
 * [Mastering Redmine](http://seattle.bibliocommons.com/item/show/2920711030_mastering_redmine)
 * [Version Control With Git, 2nd Edition](http://seattle.bibliocommons.com/item/show/2847665030_version_control_with_git,_2nd_edition)
 * [Git - Version Control for Everyone](http://seattle.bibliocommons.com/item/show/2937299030_git_-_version_control_for_everyone)
-* [LabVIEW Graphical Programming Cookbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/ide/9781782171409?bookview=overview)
-* [MATLAB for Neuroscientists, 2nd Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/computer-aided-engineering/9780123838360)
+
+### Web Frameworks, PHP
+
+* [Instant CakePHP Starter](http://seattle.bibliocommons.com/item/show/2920556030_instant_cakephp_starter)
+* [Pro PHP MVC](http://seattle.bibliocommons.com/item/show/2897789030_pro_php_mvc)
+
+### Web Frameworks, Python
+
 * [Web2py Application Development Cookbook](http://seattle.bibliocommons.com/item/show/2829329030_web2py_application_development_cookbook)
 * [Instant Django 1.5 Application Development Starter](http://seattle.bibliocommons.com/item/show/2953435030_instant_django_15_application_development_starter)
+
+### Statistics and R
+
+* [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
+* [Learning R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781449357160)
+
+### Other Popular Environments
+
+* [LabVIEW Graphical Programming Cookbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/ide/9781782171409?bookview=overview)
+* [MATLAB for Neuroscientists, 2nd Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/computer-aided-engineering/9780123838360)
