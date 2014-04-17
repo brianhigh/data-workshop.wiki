@@ -1,0 +1,3 @@
+This diagram shows an overview of the Lab Data System in the context of the entire research project.
+
+* "Example Swim Lane Diagram":../tree/master/images/Lab_Data_System_Swim_Lane_Diagram_v2.png
