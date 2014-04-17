@@ -1,0 +1,3 @@
+This flow chart shows the sampling processes of the Lab Data System.
+
+* "Lab Data System Sampling Flow Chart":../tree/master/images/Sampling_Data_Entry_Flow_Chart.png
