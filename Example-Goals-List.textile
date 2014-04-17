@@ -1,0 +1,17 @@
+The goals list should express the "who does what" of a system.
+
+From the initial "draft" [[Example System Overview]], we can glean the following system goals, in "verb noun" form, and stripped of any specific implementation ("how") details, with "roles" having specific goals.
+
+
+|_. Role |_. Goal |
+| Subject | Sign Consent Form  |
+| Sampler | Collect Consent Form  |
+| Subject | Complete Subject Form  |
+| Sampler | Collect Subject Form  |
+| Sampler | Collect Sample  |
+| Sampler | Deliver Sample |
+| Lab Tech | Test Sample  |
+| Lab Tech | Dispose Sample |
+| Statistician | Analyze Results |
+
+More details will be provided in the [[Example Structured Narrative]].
