@@ -5,7 +5,51 @@
 5. HoE: Creating more tables from ERD
 6. Discussion
 7. Action Items (readings, videos and tasks)
-8. See also:
+
+Action Items (videos, readings,  and tasks)
+------------------------------------------------
+
+<table>
+   <tr border=0>
+      <td width="128" valign="middle"><img width="128" height="128" alt="watching" src="https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/watching.jpg">
+      </td>
+      <td valign="middle">
+         <ul>
+            <li><a href="https://www.youtube.com/watch?v=bk0n2QLLxPI">MySQL WB: Creating an Entity-Relationship Diagram</a>
+            <li><a href="https://www.youtube.com/watch?v=D7uPOU0C5K4">MySQL WB: Basic Relationships </a>
+            <li><a href="https://www.youtube.com/watch?v=HusL582R2TY">MySQL WB: Modeling Relationships in a MySQL ERD</a>
+            <li><A href="https://www.youtube.com/watch?v=_TA40PY3R6A">MySQL WB: Building a Database from an ERD</a>
+         </ul>
+      </td>
+   </tr>
+   <tr>
+      <td width="128" valign="middle"><img width="128" height="128" alt="readings" src="https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/reading.jpg">
+      </td>
+      <td valign="middle">
+               <ul>
+            <li><A href="http://practicalcomputing.org/about">PCfB</a> textbook: Chapters 14 and 15
+            <li>Skim: <a href="http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition">SAMS Teach Yourself SQL on 10 Minutes</a>: Ch. 1-4
+            <li>Optional- Skim: <a href="http://www.amazon.com/dp/0123756979">RDDaI3CE</a> textbook: Chapters 7-8
+            <li>Optional- Skim: <a href="http://www.amazon.com/dp/0123756979">SQLCE3</a> textbook: Chapters 1-2
+         </ul>
+      </td>
+   </tr>
+   <tr>
+      <td width="128" valign="middle"><img width="128" height="128" alt="tasks" src="https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/tasks.jpg"></td>
+      <td valign="middle">
+         <ul>
+            <li> Normalize your <a href="http://en.wikipedia.org/wiki/Logical_data_model">Logical Data Model</a> (<a href="http://en.wikipedia.org/wiki/Entity-relationship_diagram">ERD</a>) in MySQL WB
+            <li> "Forward Engineer" your ERD to create a schema file and tables
+            <li> Post your schema and EER diagram(s) in your project wiki
+            <li> Refer to the <a href="https://github.com/brianhigh/data-workshop/wiki/Example-Requirements-Document">example</a> in the "Data Management" project wiki
+         </ul>
+      </td>
+   </tr>
+</table>
+
+
+See also:
+-----------------------
 
 * [Create New Table (in MySQL Workbench)](https://dev.mysql.com/doc/workbench/en/wb-create-new-table.html)
 * [Installing MySQL Video](https://www.youtube.com/watch?v=O4xXzTIcnDE)
