@@ -41,7 +41,7 @@ Action Items (videos, readings,  and tasks)
             <li> Normalize your <a href="http://en.wikipedia.org/wiki/Logical_data_model">Logical Data Model</a> (<a href="http://en.wikipedia.org/wiki/Entity-relationship_diagram">ERD</a>) in MySQL WB
             <li> "Forward Engineer" your ERD to create a schema file and tables
             <li> Post your schema and EER diagram(s) in your project wiki
-            <li> Refer to the <a href="https://github.com/brianhigh/data-workshop/wiki/Example-Entity-Relationship-Diagram-%28ERD%29">example ERDs</a> in the "Data Management" project wiki
+            <li> Refer to the <a href="https://github.com/brianhigh/data-workshop/wiki/Example-Entity-Relationship-Diagram-%28ERD%29">example</a> in the "Data Management" project wiki
          </ul>
       </td>
    </tr>
