@@ -1,0 +1,6 @@
+And ERD can become an Extended Entity Relationship (EER) Diagram with the additional details needed to produce a working schema.
+
+* "Example Conceptual ERD Diagram made with Creately":https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/Lab_Data_System_Conceptual_Model_ERD_v2.png
+* "Example EER Diagram made with MySQL Workbench":https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/exposure_lab_eer6.png
+* "Example schema made from EER Diagram":https://github.com/brianhigh/data-workshop/blob/master/exposure_lab_schema6.sql
+* "Example screenshot of web app made from this schema":https://raw.githubusercontent.com/brianhigh/data-workshop/master/images/subjects.png
