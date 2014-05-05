@@ -90,7 +90,7 @@ Exact topics, exercises, dates and times TBD.
 * Session 2: [Mobile Data Collection](https://github.com/brianhigh/data-workshop/blob/master/Mobile_Data_Collection.md)
 * Session 3: [Systems Analysis and Design](https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md)
 * Session 4: [Introduction to Relational Databases](https://github.com/brianhigh/data-workshop/blob/master/Introduction_to_Relational_Databases.md)
-* Session 5: [Building Database Tables](Building-Database-Tables)
+* Session 5: [Building Database Tables](https://github.com/brianhigh/data-workshop/blob/master/Building_Database_Tables.md)
 * Session 6: [Database Applications](Database-Applications)
 * Session 7: [Structured Query Language (SQL)](Structured-Query-Language-(SQL))
 * Session 8: [Embedded SQL](Embedded-SQL)
