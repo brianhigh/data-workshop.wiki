@@ -91,7 +91,7 @@ Exact topics, exercises, dates and times TBD.
 * Session 3: [Systems Analysis and Design](https://github.com/brianhigh/data-workshop/blob/master/Systems_Analysis_and_Design.md)
 * Session 4: [Introduction to Relational Databases](https://github.com/brianhigh/data-workshop/blob/master/Introduction_to_Relational_Databases.md)
 * Session 5: [Building Database Tables](https://github.com/brianhigh/data-workshop/blob/master/Building_Database_Tables.md)
-* Session 6: [Database Applications](Database-Applications) and [Structured Query Language (SQL)](Structured-Query-Language-(SQL))
+* Session 6: [Database Applications and SQL](https://github.com/brianhigh/data-workshop/blob/master/Database_Applications.md)
 * Session 7: [Web-enabled Data: Applications and Frameworks](https://github.com/brianhigh/data-workshop/wiki/Web-enabled-Data:-Applications-and-Frameworks)
 * Session 8: [Embedded SQL](Embedded-SQL)
 * Session 9: [Project Management (PM) and Version Control Systems (VCS)](Project-Management-(PM)-and-Version-Control-Systems-(VCS))
