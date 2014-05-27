@@ -43,7 +43,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Data Points](http://seattle.bibliocommons.com/item/show/2937147030_data_points)
 * [Cool Infographics](http://seattle.bibliocommons.com/item/show/2967247030_cool_infographics)
 * [Pro Data Visualization Using R and JavaScript](http://seattle.bibliocommons.com/item/show/2943148030_pro_data_visualization_using_r_and_javascript)
-* [R Graphics Cookbook](http://seattle.bibliocommons.com/item/show/2897864030_r_graphics_cookbook)
+* [R Graphics Cookbook](http://seattle.bibliocommons.com/item/show/2897864030_r_graphics_cookbook) - includes coverage of ggplot2
 * [Python Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993846030_python_data_visualization_cookbook)
 * [MATLAB Graphics and Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2897505030_matlab_graphics_and_data_visualization_cookbook)
 * [Tableau 8](http://seattle.bibliocommons.com/item/show/2993966030_tableau_8)
@@ -69,6 +69,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 * [Statistics In A Nutshell, 2nd Edition](http://seattle.bibliocommons.com/item/show/2898009030_statistics_in_a_nutshell,_2nd_edition)
 * [Learning R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781449357160)
+* [R for Everyone](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9780133257182?bookview=overview) - includes coverage of ggplot2
 
 ### Other Popular Environments
 
