@@ -94,6 +94,6 @@ Exact topics, exercises, dates and times TBD.
 * Session 6: [Database Applications and SQL](https://github.com/brianhigh/data-workshop/blob/master/Database_Applications.md)
 * Session 7: [Web-enabled Data: Applications and Frameworks](https://github.com/brianhigh/data-workshop/wiki/Web-enabled-Data:-Applications-and-Frameworks)
 * Session 8: [Cleaning Data](https://github.com/brianhigh/data-workshop/blob/master/Cleaning_Data.md) and [Applied SQL](https://github.com/brianhigh/data-workshop/blob/master/Applied_SQL.md)
-* Session 9: [Project Management (PM) and Version Control Systems (VCS)](Project-Management-(PM)-and-Version-Control-Systems-(VCS))
+* Session 9: [Project Management (PM) and Version Control Systems (VCS)](https://github.com/brianhigh/data-workshop/blob/master/Project_Management.md)
 * Session 10: [Data Security](Data-Security) and [Server Administration](Server-Administration)
 
