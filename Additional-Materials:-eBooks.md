@@ -66,6 +66,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 * [Web2py Application Development Cookbook](http://seattle.bibliocommons.com/item/show/2829329030_web2py_application_development_cookbook)
 * [Instant Django 1.5 Application Development Starter](http://seattle.bibliocommons.com/item/show/2953435030_instant_django_15_application_development_starter)
+* [Learn Python the Hard Way](http://seattle.bibliocommons.com/item/show/2866820030_learn_python_the_hard_way)
 
 ### Statistics and R
 
