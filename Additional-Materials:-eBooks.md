@@ -20,6 +20,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### Data Analysis and Manipulation
 
+* [Data Just Right](http://seattle.bibliocommons.com/item/show/2975295030_data_just_right)
 * [Practical Data Analysis](http://seattle.bibliocommons.com/item/show/2977399030_practical_data_analysis)
 * [Bad Data Handbook](http://seattle.bibliocommons.com/item/show/2896620030_bad_data_handbook)
 * [Using OpenRefine](http://seattle.bibliocommons.com/item/show/2994018030_using_openrefine)
