@@ -50,14 +50,26 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### Data Visualization
 
+* [Data Visualization](http://seattle.bibliocommons.com/item/show/2920190030_data_visualization)
 * [Data Points](http://seattle.bibliocommons.com/item/show/2937147030_data_points)
 * [Cool Infographics](http://seattle.bibliocommons.com/item/show/2967247030_cool_infographics)
+* [The Power of Infographics](http://seattle.bibliocommons.com/item/show/3012056030_the_power_of_infographics)
+* [Design for Information](http://seattle.bibliocommons.com/item/show/2993199030_design_for_information)
+* [Information Visualization](http://seattle.bibliocommons.com/item/show/2904948030_information_visualization)
+* [Interactive Data Visualization For The Web](http://seattle.bibliocommons.com/item/show/2897289030_interactive_data_visualization_for_the_web)
+* [Data Visualization With D3.js](http://seattle.bibliocommons.com/item/show/2993183030_data_visualization_with_d3js)
+* [Data Visualization With D3.js Cookbook](http://seattle.bibliocommons.com/item/show/2993184030_data_visualization_with_d3js_cookbook)
+* [Social Data Visualization With HTML5 and JavaScript](http://seattle.bibliocommons.com/item/show/2993925030_social_data_visualization_with_html5_and_javascript)
 * [Pro Data Visualization Using R and JavaScript](http://seattle.bibliocommons.com/item/show/2943148030_pro_data_visualization_using_r_and_javascript)
 * [R Graphics Cookbook](http://seattle.bibliocommons.com/item/show/2897864030_r_graphics_cookbook) - includes coverage of ggplot2
 * [Python Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993846030_python_data_visualization_cookbook)
+* [Learning IPython for Interactive Computing and Data Visualization](http://seattle.bibliocommons.com/item/show/2920675030_learning_ipython_for_interactive_computing_and_data_visualization)
+* [Visual Data Mining](http://seattle.bibliocommons.com/item/show/2898159030_visual_data_mining)
 * [MATLAB Graphics and Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2897505030_matlab_graphics_and_data_visualization_cookbook)
 * [Tableau 8](http://seattle.bibliocommons.com/item/show/2993966030_tableau_8)
 * [Tableau Data Visualization Cookbook](http://seattle.bibliocommons.com/item/show/2993967030_tableau_data_visualization_cookbook)
+* [High Performance Visualization](http://seattle.bibliocommons.com/item/show/2993391030_high_performance_visualization)
+
 
 ### Git and Redmine
 
