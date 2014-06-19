@@ -27,7 +27,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Using OpenRefine](http://seattle.bibliocommons.com/item/show/2994018030_using_openrefine)
 * [Python For Data Analysis](http://seattle.bibliocommons.com/item/show/2897854030_python_for_data_analysis)
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
-* [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r
+* [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r)
 * [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 
 ### Machine Learning
