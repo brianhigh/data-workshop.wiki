@@ -29,6 +29,10 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
 * [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r
 * [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
+
+### Machine Learning
+
+* [Machine Learning](http://seattle.bibliocommons.com/item/show/2897457030_machine_learning)
 * [Machine Learning With R](http://seattle.bibliocommons.com/item/show/2993600030_machine_learning_with_r)
 * [Machine Learning in Action](http://seattle.bibliocommons.com/item/show/2835067030_machine_learning_in_action)
 * [Building Machine Learning Systems With Python](http://seattle.bibliocommons.com/item/show/2974991030_building_machine_learning_systems_with_python)
