@@ -92,7 +92,7 @@ Exact topics, exercises, dates and times TBD.
 * Session 4: [Introduction to Relational Databases](https://github.com/brianhigh/data-workshop/blob/master/Introduction_to_Relational_Databases.md)
 * Session 5: [Building Database Tables](https://github.com/brianhigh/data-workshop/blob/master/Building_Database_Tables.md)
 * Session 6: [Database Applications and SQL](https://github.com/brianhigh/data-workshop/blob/master/Database_Applications.md)
-* Session 7: [Web-enabled Data: Applications and Frameworks](https://github.com/brianhigh/data-workshop/wiki/Web-enabled-Data:-Applications-and-Frameworks)
+* Session 7: [Web-enabled Data: Applications and Frameworks](https://github.com/brianhigh/data-workshop/blob/master/Web_Enabled_Data.md)
 * Session 8: [Cleaning Data](https://github.com/brianhigh/data-workshop/blob/master/Cleaning_Data.md) and [Applied SQL](https://github.com/brianhigh/data-workshop/blob/master/Applied_SQL.md)
 * Session 9: [Project Management (PM) and Version Control Systems (VCS)](https://github.com/brianhigh/data-workshop/blob/master/Project_Management.md)
 * Session 10: [Data Security and System Administration](https://github.com/brianhigh/data-workshop/blob/master/Data_Security.md)
