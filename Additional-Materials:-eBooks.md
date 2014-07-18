@@ -10,6 +10,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
 * [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
+* [Instant Debian - Build A Web Server](http://seattle.bibliocommons.com/item/show/2993443030_instant_debian_-_build_a_web_server)
 
 ### Process and Data Modeling
 
@@ -29,6 +30,8 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
 * [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r)
 * [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
+* [Data Mining for Bioinformatics](http://seattle.bibliocommons.com/item/show/3020249030_data_mining_for_bioinformatics)
+* [Data Mining Applications With R ](http://seattle.bibliocommons.com/item/show/2975297030_data_mining_applications_with_r)
 
 ### Machine Learning
 
@@ -36,6 +39,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Machine Learning With R](http://seattle.bibliocommons.com/item/show/2993600030_machine_learning_with_r)
 * [Machine Learning in Action](http://seattle.bibliocommons.com/item/show/2835067030_machine_learning_in_action)
 * [Building Machine Learning Systems With Python](http://seattle.bibliocommons.com/item/show/2974991030_building_machine_learning_systems_with_python)
+* [Machine Learning for Hackers](http://seattle.bibliocommons.com/item/show/2798648030_machine_learning_for_hackers)
 
 ### SQL
 
