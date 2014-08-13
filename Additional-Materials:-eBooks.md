@@ -20,6 +20,14 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [UML Database Modeling Workbook](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/uml/9781935504511)
 * [UML Requirements Modeling For Business Analysts](http://seattle.bibliocommons.com/item/show/2861156030_uml_requirements_modeling_for_business_analysts)
 
+### Data Science and Big Data
+
+* [Data Scientist: The Definitive Guide to Becoming a Data Scientist](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/9781935504696)
+* [Doing Data Science](http://seattle.bibliocommons.com/item/show/2975435030_doing_data_science)
+* [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r)
+* [Planning for Big Data](http://seattle.bibliocommons.com/item/show/2828633030_planning_for_big_data)
+* [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
+
 ### Data Analysis and Manipulation
 
 * [Data Just Right](http://seattle.bibliocommons.com/item/show/2975295030_data_just_right)
@@ -29,8 +37,6 @@ Some of the eBooks we will be using (a page here, a section there) are:
 * [Using OpenRefine](http://seattle.bibliocommons.com/item/show/2994018030_using_openrefine)
 * [Python For Data Analysis](http://seattle.bibliocommons.com/item/show/2897854030_python_for_data_analysis)
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
-* [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r)
-* [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 * [Data Mining for Bioinformatics](http://seattle.bibliocommons.com/item/show/3020249030_data_mining_for_bioinformatics)
 * [Data Mining Applications With R ](http://seattle.bibliocommons.com/item/show/2975297030_data_mining_applications_with_r)
 
