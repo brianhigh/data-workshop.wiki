@@ -81,6 +81,14 @@ CREATE TABLE arrests
 	UrbanPop INTEGER,
 	Rape REAL 
 );
+> cat(dbGetQuery(con, "SELECT sql from sqlite_master WHERE type='table' and name = 'arrests';")$sql)
+CREATE TABLE arrests 
+( row_names TEXT,
+	Murder REAL,
+	Assault INTEGER,
+	UrbanPop INTEGER,
+	Rape REAL 
+);
 > dbGetQuery(con, "SELECT COUNT(*) FROM arrests")[1, ]
 [1] 50
 > dbListTables(con)
