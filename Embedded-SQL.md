@@ -71,17 +71,8 @@ Loading required package: DBI
 > data(USArrests)
 > dbWriteTable(con, "arrests", USArrests)
 [1] TRUE
-> system("file ~/file1ea87682fba.sqlite")
-/home/MyUsername/file1ea87682fba.sqlite: SQLite 3.x database
-> system("sqlite3 ~/file1ea87682fba.sqlite .dump | grep -A6 '^CREATE TABLE arrests'")
-CREATE TABLE arrests 
-( row_names TEXT,
-	Murder REAL,
-	Assault INTEGER,
-	UrbanPop INTEGER,
-	Rape REAL 
-);
-> cat(dbGetQuery(con, "SELECT sql from sqlite_master WHERE type='table' and name = 'arrests';")$sql)
+> query <- "SELECT sql from sqlite_master WHERE type='table' and name = 'arrests';"
+> cat(dbGetQuery(con, query)$sql)
 CREATE TABLE arrests 
 ( row_names TEXT,
 	Murder REAL,
