@@ -86,7 +86,12 @@ CREATE TABLE arrests
 [1] "arrests"
 > dbListFields(con, "arrests")
 [1] "row_names" "Murder"    "Assault"   "UrbanPop"  "Rape"     
-> dbGetQuery(con, "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10")
+> query <- "SELECT row_names AS State, Murder, Assault, 
+                ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio 
+            FROM arrests 
+            ORDER BY MurderAssaultRatio DESC 
+            LIMIT 10"
+> dbGetQuery(con, query)
            State Murder Assault MurderAssaultRatio
 1         Hawaii    5.3      46               11.5
 2       Kentucky    9.7     109                8.9
@@ -103,7 +108,12 @@ CREATE TABLE arrests
 And we can see that this same query result can be produced from the Bash shell using the `sqlite3` command, using the same SQL SELECT statement. First we will set `.header on`, `.mode column`, and `.width 15` so that the formatting of the output will be similar. We do this with an "init file" which we will create with `echo`, which is a shell command that sends a text string to a file. The commands look like this:
 ```
 $ echo -e ".header on\n.mode column\n.width 15" > sqlite.init
-$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "SELECT row_names AS State, Murder, Assault, ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio FROM arrests ORDER BY MurderAssaultRatio DESC LIMIT 10"
+$ QUERY="SELECT row_names AS State, Murder, Assault, 
+                ROUND(100 * Murder / Assault, 1) AS MurderAssaultRatio 
+            FROM arrests 
+            ORDER BY MurderAssaultRatio DESC 
+            LIMIT 10"
+$ sqlite3 -init sqlite.init ~/file1ea87682fba.sqlite "$QUERY"
 -- Loading resources from sqlite.init
 State            Murder      Assault     MurderAssaultRatio
 ---------------  ----------  ----------  ------------------
