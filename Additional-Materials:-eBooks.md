@@ -10,6 +10,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
 * [Instant Debian - Build A Web Server](http://seattle.bibliocommons.com/item/show/2993443030_instant_debian_-_build_a_web_server)
+* [Database Design for Mere Mortals](https://seattle.bibliocommons.com/item/show/3071534030_database_design_for_mere_mortals)
 
 ### Process and Data Modeling
 
