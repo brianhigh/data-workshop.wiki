@@ -44,7 +44,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 ### SQL Database Products
 
 * [MySQL Workbench Data Modeling and Development](http://seattle.bibliocommons.com/item/show/2976988030_mysql_workbench)
-* [PostgreSQL Up And Running](http://seattle.bibliocommons.com/item/show/2847480030_postgresql)
+* [PostgreSQL Up And Running](https://seattle.bibliocommons.com/item/show/3095856030_postgresql)
 
 ### Data Visualization
 
