@@ -9,9 +9,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 ### Information Systems (IS) and Database Management Systems (DBMS)
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
-* [System Analysis and Design, Fifth Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/software-engineering-and-development/9781118057629)
 * [Instant Debian - Build A Web Server](http://seattle.bibliocommons.com/item/show/2993443030_instant_debian_-_build_a_web_server)
-* [Express Learning: Database Management Systems](http://seattle.bibliocommons.com/item/show/2827870030_express_learning)
 
 ### Process and Data Modeling
 
