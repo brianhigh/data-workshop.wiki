@@ -6,11 +6,10 @@ http://www.spl.org/using-the-library/get-started/get-a-library-card
 
 Some of the eBooks we will be using (a page here, a section there) are:
 
-### Information Systems (IS) and Database Management Systems (DBMS)
+### Information Systems (IS)
 
 * [Introduction to Information Systems](http://seattle.bibliocommons.com/item/show/2847281030_introduction_to_information_systems)
 * [Instant Debian - Build A Web Server](http://seattle.bibliocommons.com/item/show/2993443030_instant_debian_-_build_a_web_server)
-* [Database Design for Mere Mortals](https://seattle.bibliocommons.com/item/show/3071534030_database_design_for_mere_mortals)
 
 ### Process and Data Modeling
 
@@ -37,9 +36,10 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### SQL
 
-* [Sams Teach Yourself SQL In 10 Minutes, Fourth Edition](http://seattle.bibliocommons.com/item/show/2897906030_sams_teach_yourself_sql_in_10_minutes,_fourth_edition)
+* [Sams Teach Yourself SQL In 10 Minutes](https://seattle.bibliocommons.com/search?utf8=%E2%9C%93&t=smart&search_category=keyword&q=Sams+Teach+Yourself+SQL+In+10+Minutes&commit=Search)
 * [Downloads for SAMS SQL book](http://forta.com/books/0672336073/)
 * [SQL For Dummies, 8th Edition](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/sql/9781118657119)
+* [Database Design for Mere Mortals](https://seattle.bibliocommons.com/item/show/3071534030_database_design_for_mere_mortals)
 
 ### SQL Database Products
 
