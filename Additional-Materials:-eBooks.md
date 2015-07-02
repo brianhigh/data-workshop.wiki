@@ -63,17 +63,16 @@ Some of the eBooks we will be using (a page here, a section there) are:
 ### Git and Redmine
 
 * [Mastering Redmine](http://seattle.bibliocommons.com/item/show/2920711030_mastering_redmine)
-* [Version Control With Git, 2nd Edition](http://seattle.bibliocommons.com/item/show/2847665030_version_control_with_git,_2nd_edition)
+* [Git: Distributed Version Control—Fundamentals and Workflows](https://seattle.bibliocommons.com/item/show/3094844030_git)
 * [Git - Version Control for Everyone](http://seattle.bibliocommons.com/item/show/2937299030_git_-_version_control_for_everyone)
+* [Git Version Control Cookbook](https://seattle.bibliocommons.com/item/show/3072331030_git_version_control_cookbook)
 
 ### Web Frameworks, PHP
 
 * [Instant CakePHP Starter](http://seattle.bibliocommons.com/item/show/2920556030_instant_cakephp_starter)
-* [Pro PHP MVC](http://seattle.bibliocommons.com/item/show/2897789030_pro_php_mvc)
 
 ### Web Frameworks, Python
 
-* [Web2py Application Development Cookbook](http://seattle.bibliocommons.com/item/show/2829329030_web2py_application_development_cookbook)
 * [Instant Django 1.5 Application Development Starter](http://seattle.bibliocommons.com/item/show/2953435030_instant_django_15_application_development_starter)
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
 
