@@ -20,9 +20,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 ### Data Science and Big Data
 
 * [Data Scientist: The Definitive Guide to Becoming a Data Scientist](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/databases/9781935504696)
-* [Doing Data Science](http://seattle.bibliocommons.com/item/show/2975435030_doing_data_science)
 * [Practical Data Science with R](http://seattle.bibliocommons.com/item/show/3006233030_practical_data_science_with_r)
-* [Planning for Big Data](http://seattle.bibliocommons.com/item/show/2828633030_planning_for_big_data)
 * [Big Data Analytics With R and Hadoop](http://seattle.bibliocommons.com/item/show/2974918030_big_data_analytics_with_r_and_hadoop)
 
 ### Data Mining, Manipulation and Analysis
