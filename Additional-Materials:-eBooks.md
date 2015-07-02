@@ -32,11 +32,8 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### Machine Learning
 
-* [Machine Learning](http://seattle.bibliocommons.com/item/show/2897457030_machine_learning)
 * [Machine Learning With R](http://seattle.bibliocommons.com/item/show/2993600030_machine_learning_with_r)
-* [Machine Learning in Action](http://seattle.bibliocommons.com/item/show/2835067030_machine_learning_in_action)
 * [Building Machine Learning Systems With Python](http://seattle.bibliocommons.com/item/show/2974991030_building_machine_learning_systems_with_python)
-* [Machine Learning for Hackers](http://seattle.bibliocommons.com/item/show/2798648030_machine_learning_for_hackers)
 
 ### SQL
 
