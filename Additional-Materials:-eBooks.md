@@ -25,15 +25,10 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### Data Mining, Manipulation and Analysis
 
-* [Data Mining for Bioinformatics](http://seattle.bibliocommons.com/item/show/3020249030_data_mining_for_bioinformatics)
 * [Data Mining Applications With R ](http://seattle.bibliocommons.com/item/show/2975297030_data_mining_applications_with_r)
-* [Bad Data Handbook](http://seattle.bibliocommons.com/item/show/2896620030_bad_data_handbook)
-* [Taming Text](http://seattle.bibliocommons.com/item/show/2937934030_taming_text)
 * [Using OpenRefine](http://seattle.bibliocommons.com/item/show/2994018030_using_openrefine)
 * [Data Manipulation with R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781783281091)
 * [Practical Data Analysis](http://seattle.bibliocommons.com/item/show/2977399030_practical_data_analysis)
-* [Python For Data Analysis](http://seattle.bibliocommons.com/item/show/2897854030_python_for_data_analysis)
-* [Data Just Right](http://seattle.bibliocommons.com/item/show/2975295030_data_just_right)
 
 ### Machine Learning
 
