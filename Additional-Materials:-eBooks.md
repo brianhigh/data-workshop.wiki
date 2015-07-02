@@ -78,7 +78,7 @@ Some of the eBooks we will be using (a page here, a section there) are:
 
 ### Statistics and R
 
-* [An Introduction Using R](https://seattle.bibliocommons.com/item/show/3096244030_statistics)
+* [Statistics: An Introduction Using R](https://seattle.bibliocommons.com/item/show/3096244030_statistics)
 * [Learning R](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9781449357160)
 * [R for Everyone](http://proquest.safaribooksonline.com.ezproxy.spl.org:2048/book/programming/r/9780133257182?bookview=overview) - includes coverage of ggplot2
 
